@@ -1,4 +1,28 @@
 {
+  "https://www.threads.com/t/DgUGH2zAefH": {
+    "title": "@feelfree_ai: 마이크로소프트 연구진이 별도의 정답 라벨이나 필터 없이 스스로 수...",
+    "sent_at": "2026-11-30T06:08:58.091620+00:00"
+  },
+  "https://www.threads.com/t/DgUwVj_gagu": {
+    "title": "@feelfree_ai: 165개의 Inkling 2 Small 에이전트가 사람 손 없이 커널 코드를 최적화해 Qwen3.5-4B ...",
+    "sent_at": "2026-11-30T06:08:57.724453+00:00"
+  },
+  "https://techcrunch.com/?p=3192897": {
+    "title": "Is the newsletter business slowing down?",
+    "sent_at": "2026-11-30T06:08:32.418669+00:00"
+  },
+  "https://techcrunch.com/?p=3192903": {
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "sent_at": "2026-11-30T06:08:32.049299+00:00"
+  },
+  "https://techcrunch.com/?p=3192900": {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "sent_at": "2026-11-30T06:08:31.664288+00:00"
+  },
+  "https://techcrunch.com/?p=3192846": {
+    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "sent_at": "2026-11-30T06:08:31.289714+00:00"
+  },
   "https://www.threads.com/t/DgSUtKCAd0G": {
     "title": "@feelfree_ai: 거울 하나만 놓았는데 실제 로봇 팔의 블록 쌓기 성공률이 80%에...",
     "sent_at": "2026-11-29T05:36:43.371118+00:00"
@@ -1974,29 +1998,5 @@
   "https://www.threads.com/t/DfI-MPqAWyz": {
     "title": "@feelfree_ai: 1,000페이지가 넘는 대용량 PDF를 메모리 폭증 없이 한 번에 파싱해내...",
     "sent_at": "2026-10-31T04:01:36.382494+00:00"
-  },
-  "01M64V2TDYZYSS8RE60T3MWKSM": {
-    "title": "Cloudflare services for private origins is now generally available",
-    "sent_at": "2026-10-31T04:01:18.437018+00:00"
-  },
-  "01M66XYRNK559YY01V2P37EBD7": {
-    "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-    "sent_at": "2026-10-31T04:01:17.998531+00:00"
-  },
-  "https://huggingface.co/blog/nvidia/nemotron-halloween": {
-    "title": "nemotron-halloween",
-    "sent_at": "2026-10-31T04:01:15.302437+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99597": {
-    "title": "Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals",
-    "sent_at": "2026-10-31T04:01:14.371905+00:00"
-  },
-  "https://openai.com/index/fair-use-benefits-everyone": {
-    "title": "Fair use benefits everyone",
-    "sent_at": "2026-10-31T04:01:12.698904+00:00"
-  },
-  "https://openai.com/index/community-safety-report-and-new-protections-for-teens": {
-    "title": "Community safety report and new protections for teens",
-    "sent_at": "2026-10-31T04:01:12.274750+00:00"
   }
 }
