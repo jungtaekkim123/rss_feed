@@ -1,4 +1,120 @@
 {
+  "https://www.threads.com/t/DgW20N5Abgb": {
+    "title": "@feelfree_ai: MIT가 실제 로봇 학습 없이 시뮬레이션 강화학습(RL)만으로 LLM이 로보...",
+    "sent_at": "2026-12-01T14:15:56.249852+00:00"
+  },
+  "https://www.threads.com/t/DgXQAhhksdn": {
+    "title": "@feelfree_ai: n8n 팀이 실제 브라우저로 웹 업무를 직접 처리하는 개인 AI 에이전트 ...",
+    "sent_at": "2026-12-01T14:15:55.774623+00:00"
+  },
+  "https://www.threads.com/t/DgY3zJFgeVz": {
+    "title": "@feelfree_ai: Meta AI와 공동 연구진이 멀티모달 장기 기억 벤치마크에서 기존 최고 ...",
+    "sent_at": "2026-12-01T14:15:55.308994+00:00"
+  },
+  "https://www.threads.com/t/DgZohrtElVa": {
+    "title": "@feelfree_ai: 딥마인드의 Maarten Grootendorst가 30개 이상의 시각 자료로 주요 AI 에이전트 하네...",
+    "sent_at": "2026-12-01T14:15:54.830335+00:00"
+  },
+  "c5d073b17a7b1633bbb00f7fcc63b00114dcd21c": {
+    "title": "AWS builds new paths from idea to app for developers",
+    "sent_at": "2026-12-01T14:15:36.391819+00:00"
+  },
+  "01M8QHTG2X8919VMG9FHJMCABJ": {
+    "title": "Post-quantum cryptography is still safe",
+    "sent_at": "2026-12-01T14:15:35.582695+00:00"
+  },
+  "https://medium.com/p/a13b8b1ae8da": {
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "sent_at": "2026-12-01T14:15:34.306668+00:00"
+  },
+  "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
+    "title": "Edge AI in wonderland",
+    "sent_at": "2026-12-01T14:15:33.443252+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/autofa": {
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "sent_at": "2026-12-01T14:15:32.983114+00:00"
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "sent_at": "2026-12-01T14:15:32.518994+00:00"
+  },
+  "https://huggingface.co/blog/allenai/olmicro": {
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "sent_at": "2026-12-01T14:15:31.707210+00:00"
+  },
+  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "sent_at": "2026-12-01T14:15:31.246992+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100219": {
+    "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+    "sent_at": "2026-12-01T14:15:26.005991+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100194": {
+    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "sent_at": "2026-12-01T14:15:25.545382+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100191": {
+    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "sent_at": "2026-12-01T14:15:25.079740+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100262": {
+    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "sent_at": "2026-12-01T14:15:24.617765+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100210": {
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "sent_at": "2026-12-01T14:15:24.148847+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/search-services-history-controls/": {
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "sent_at": "2026-12-01T14:15:18.822840+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": {
+    "title": "How agents are reshaping software engineering",
+    "sent_at": "2026-12-01T14:15:18.341082+00:00"
+  },
+  "https://openai.com/business/customer-stories/smart-biz-it-dots": {
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "sent_at": "2026-12-01T14:15:16.433492+00:00"
+  },
+  "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+    "title": "People must remain in control of the future",
+    "sent_at": "2026-12-01T14:15:15.973481+00:00"
+  },
+  "https://openai.com/business/customer-stories/netomi-2026": {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "sent_at": "2026-12-01T14:15:15.489555+00:00"
+  },
+  "https://github.blog/?p=100485": {
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "sent_at": "2026-12-01T14:15:06.102926+00:00"
+  },
+  "https://github.blog/?p=100505": {
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "sent_at": "2026-12-01T14:15:05.643156+00:00"
+  },
+  "https://techcrunch.com/?p=3193699": {
+    "title": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
+    "sent_at": "2026-12-01T14:15:03.734522+00:00"
+  },
+  "https://techcrunch.com/?p=3193596": {
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "sent_at": "2026-12-01T14:15:03.274227+00:00"
+  },
+  "https://techcrunch.com/?p=3193425": {
+    "title": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
+    "sent_at": "2026-12-01T14:15:02.811183+00:00"
+  },
+  "https://techcrunch.com/?p=3193347": {
+    "title": "YouTube launches year-end recaps for videos and music",
+    "sent_at": "2026-12-01T14:15:02.340974+00:00"
+  },
+  "https://techcrunch.com/?p=3193271": {
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "sent_at": "2026-12-01T14:15:01.884996+00:00"
+  },
   "https://www.threads.com/t/DgUGH2zAefH": {
     "title": "@feelfree_ai: 마이크로소프트 연구진이 별도의 정답 라벨이나 필터 없이 스스로 수...",
     "sent_at": "2026-11-30T06:08:58.091620+00:00"
@@ -1882,121 +1998,5 @@
   "https://openai.com/index/lifeval": {
     "title": "LifeVal",
     "sent_at": "2026-11-03T05:20:29.586270+00:00"
-  },
-  "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai": {
-    "title": "Preparing our next security sprint to harden OpenAI",
-    "sent_at": "2026-11-03T05:20:29.212169+00:00"
-  },
-  "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties": {
-    "title": "Rewarding defenders with bigger bug bounties",
-    "sent_at": "2026-11-03T05:20:28.839513+00:00"
-  },
-  "https://openai.com/index/grid-protectors-program": {
-    "title": "Introducing the Grid Protectors Program",
-    "sent_at": "2026-11-03T05:20:28.470506+00:00"
-  },
-  "https://openai.com/index/scaling-git-at-openai": {
-    "title": "Scaling Git at OpenAI",
-    "sent_at": "2026-11-03T05:20:28.069058+00:00"
-  },
-  "https://techcrunch.com/?p=3184483": {
-    "title": "Hinge tests a cheaper plan as users become more fed up paying for dating apps",
-    "sent_at": "2026-11-03T05:20:15.237985+00:00"
-  },
-  "https://techcrunch.com/?p=3184485": {
-    "title": "Y Combinator’s Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
-    "sent_at": "2026-11-03T05:20:14.866163+00:00"
-  },
-  "https://techcrunch.com/?p=3184542": {
-    "title": "Ukraine’s new pocket-sized gadget turns Russian drones’ cameras against them",
-    "sent_at": "2026-11-03T05:20:14.496047+00:00"
-  },
-  "https://techcrunch.com/?p=3184506": {
-    "title": "Apple may try to increase revenue by doing…something with third-party AI apps",
-    "sent_at": "2026-11-03T05:20:14.130539+00:00"
-  },
-  "https://techcrunch.com/?p=3184353": {
-    "title": "Google takes Dreambeans to India in bid to bring AI-generated personal stories to the masses",
-    "sent_at": "2026-11-03T05:20:13.753752+00:00"
-  },
-  "https://www.threads.com/t/DfOQIXVAWvn": {
-    "title": "@feelfree_ai: DeepSeek Harness 팀에서 더 높은 자율성을 가진 에이전트 시스템 구축을 ...",
-    "sent_at": "2026-11-02T04:24:49.558466+00:00"
-  },
-  "https://github.blog/?p=99918": {
-    "title": "Game Off 2026: The theme is SHIFT",
-    "sent_at": "2026-11-02T04:24:24.014194+00:00"
-  },
-  "https://techcrunch.com/?p=3184037": {
-    "title": "Binance resumes withdrawals following $6.3 billion breach",
-    "sent_at": "2026-11-02T04:24:23.357178+00:00"
-  },
-  "https://techcrunch.com/?p=3183874": {
-    "title": "TechCrunch Mobility: A new, bigger AV boom is here",
-    "sent_at": "2026-11-02T04:24:22.286333+00:00"
-  },
-  "https://techcrunch.com/?p=3184041": {
-    "title": "AI can make tech CEOs’ lives easier. What about everyone else?",
-    "sent_at": "2026-11-02T04:24:21.859221+00:00"
-  },
-  "https://techcrunch.com/?p=3184048": {
-    "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
-    "sent_at": "2026-11-02T04:24:21.435764+00:00"
-  },
-  "https://techcrunch.com/?p=3184061": {
-    "title": "Borrowed reading: stories from our extended colleagues",
-    "sent_at": "2026-11-02T04:24:21.009834+00:00"
-  },
-  "https://www.threads.com/t/DfJQPYpgYP_": {
-    "title": "@feelfree_ai: Rust로 GPU 커널을 직접 구현해 기존 pyannote 대비 화자 분리 속도를 60배 끄...",
-    "sent_at": "2026-11-01T04:23:07.713487+00:00"
-  },
-  "https://www.threads.com/t/DfKhRBEgcP0": {
-    "title": "@feelfree_ai: IBM에서 모델 변경 없이 에이전트와 툴 사이에 의사결정 게이트(JevAct)르...",
-    "sent_at": "2026-11-01T04:23:07.341711+00:00"
-  },
-  "https://www.threads.com/t/DfLqvpvARmC": {
-    "title": "@feelfree_ai: 칭화대와 칭하이대 연구진이 시끄러운 환경에서 화자의 입모양만 ...",
-    "sent_at": "2026-11-01T04:23:06.951654+00:00"
-  },
-  "https://goddaehee.tistory.com/pages/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8": {
-    "title": "개인정보처리방침",
-    "sent_at": "2026-11-01T04:22:46.267515+00:00"
-  },
-  "https://goddaehee.tistory.com/649": {
-    "title": "[GPT-6.1 Sol] OpenAI DevDay 2026 정리 - 6.1Sol&middot;가격&middot;속도&middot;Ultrafast&middot;dots 등 정리",
-    "sent_at": "2026-11-01T04:22:45.904328+00:00"
-  },
-  "https://techcrunch.com/?p=3184004": {
-    "title": "OpenAI reportedly lowers funding target for new round",
-    "sent_at": "2026-11-01T04:22:37.435889+00:00"
-  },
-  "https://techcrunch.com/?p=3184013": {
-    "title": "Judge allows NAACP lawsuit over xAI data center pollution to move forward",
-    "sent_at": "2026-11-01T04:22:37.009845+00:00"
-  },
-  "https://techcrunch.com/?p=3184015": {
-    "title": "4 days left: How TechCrunch Founder Summit helps you make more useful connections to scale",
-    "sent_at": "2026-11-01T04:22:36.639120+00:00"
-  },
-  "https://techcrunch.com/?p=3184023": {
-    "title": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’",
-    "sent_at": "2026-11-01T04:22:36.254185+00:00"
-  },
-  "https://techcrunch.com/?p=3183712": {
-    "title": "Data centers are now a midterm issue, even in Brooklyn",
-    "sent_at": "2026-11-01T04:22:35.893903+00:00"
-  },
-  "https://www.threads.com/t/DfHJAqjAYKw": {
-    "title": "@feelfree_ai: Meta FAIR에서 다른 모델의 출력값으로 몰래 증류(Distillation) 학습한 AI 모ᄃ...",
-    "sent_at": "2026-10-31T04:01:37.301443+00:00"
-  },
-  "https://www.threads.com/t/DfHrj8BgQYo": {
-    "title": "@feelfree_ai: Transformers에서 이제 추가 학습 없이 여러 임베딩 모델을 하나로 합치는 ...",
-    "sent_at": "2026-10-31T04:01:36.826681+00:00"
-  },
-  "https://www.threads.com/t/DfI-MPqAWyz": {
-    "title": "@feelfree_ai: 1,000페이지가 넘는 대용량 PDF를 메모리 폭증 없이 한 번에 파싱해내...",
-    "sent_at": "2026-10-31T04:01:36.382494+00:00"
   }
 }
