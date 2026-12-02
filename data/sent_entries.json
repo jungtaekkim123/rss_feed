@@ -1,4 +1,116 @@
 {
+  "https://www.threads.com/t/DgbRg0bkmH_": {
+    "title": "@feelfree_ai: Codex, Claude Code, Gemini CLI 등 여러 코딩 에이전트를 단 하나의 API로 묶어 쓸 수 ᄋ...",
+    "sent_at": "2026-12-02T20:03:51.100099+00:00"
+  },
+  "https://www.threads.com/t/DgbcI9YEpUi": {
+    "title": "@feelfree_ai: 125B Qwen3.8-Flash-Next에 268MB 루프 어댑터를 얹어 LiveCodeBench v6 정답률을 85.7%(+8%p)로 ᄂ...",
+    "sent_at": "2026-12-02T20:03:50.661143+00:00"
+  },
+  "https://d2.naver.com/news/4996935": {
+    "title": "FE News 26년 12월 소식을 전해드립니다.",
+    "sent_at": "2026-12-02T20:03:37.393922+00:00"
+  },
+  "e087561219f1e2654bc09dda850bd02364b0229a": {
+    "title": "AWS is making a higher standard of security possible",
+    "sent_at": "2026-12-02T20:03:33.922028+00:00"
+  },
+  "6ddbba8d80cf5717e08c98c0a5c1063fa7122015": {
+    "title": "AWS builds for more ambitious agents",
+    "sent_at": "2026-12-02T20:03:33.502259+00:00"
+  },
+  "5d56ebb9b037b02c7283390bffa0d3adda984f96": {
+    "title": "AWS helps agents do more with your data",
+    "sent_at": "2026-12-02T20:03:33.071010+00:00"
+  },
+  "01M8T07HRDAQ8TNX7HV9JM3BBB": {
+    "title": "Varlock is joining Cloudflare",
+    "sent_at": "2026-12-02T20:03:30.260340+00:00"
+  },
+  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "sent_at": "2026-12-02T20:03:28.835897+00:00"
+  },
+  "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "sent_at": "2026-12-02T20:03:28.420935+00:00"
+  },
+  "https://huggingface.co/blog/allenai/molmoweb2": {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "sent_at": "2026-12-02T20:03:28.011375+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100273": {
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "sent_at": "2026-12-02T20:03:25.090518+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100321": {
+    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+    "sent_at": "2026-12-02T20:03:24.657986+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100327": {
+    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "sent_at": "2026-12-02T20:03:24.203723+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100342": {
+    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+    "sent_at": "2026-12-02T20:03:23.789923+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100367": {
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "sent_at": "2026-12-02T20:03:23.363772+00:00"
+  },
+  "https://openai.com/index/openai-aws-reinvent-2026": {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "sent_at": "2026-12-02T20:03:17.844122+00:00"
+  },
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+    "title": "Bringing dots to more people in ChatGPT",
+    "sent_at": "2026-12-02T20:03:17.422678+00:00"
+  },
+  "https://goddaehee.tistory.com/668": {
+    "title": "Claude Code(클로드 코드) Mods란? 클로드 코드 Mods(모즈) 만들기&middot;보안&middot;변경점 정리(훅&middot;스킬&middot;MCP와 차이)",
+    "sent_at": "2026-12-02T20:03:14.757649+00:00"
+  },
+  "https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization": {
+    "title": "How to choose the next safe step in application modernization",
+    "sent_at": "2026-12-02T20:03:07.715481+00:00"
+  },
+  "https://github.blog/art-of-play-in-the-age-of-ai": {
+    "title": "Art of play in the age of AI",
+    "sent_at": "2026-12-02T20:03:07.297750+00:00"
+  },
+  "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "sent_at": "2026-12-02T20:03:06.879106+00:00"
+  },
+  "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "sent_at": "2026-12-02T20:03:06.437503+00:00"
+  },
+  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": {
+    "title": "How do you build securely when AI is writing more of the code?",
+    "sent_at": "2026-12-02T20:03:06.008572+00:00"
+  },
+  "https://techcrunch.com/?p=3194420": {
+    "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+    "sent_at": "2026-12-02T20:03:01.015095+00:00"
+  },
+  "https://techcrunch.com/?p=3194437": {
+    "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+    "sent_at": "2026-12-02T20:03:00.557004+00:00"
+  },
+  "https://techcrunch.com/?p=3194421": {
+    "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+    "sent_at": "2026-12-02T20:03:00.130343+00:00"
+  },
+  "https://techcrunch.com/?p=3194462": {
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "sent_at": "2026-12-02T20:02:59.711804+00:00"
+  },
+  "https://techcrunch.com/?p=3194440": {
+    "title": "Flock to lay off 28% of its staff",
+    "sent_at": "2026-12-02T20:02:59.264820+00:00"
+  },
   "https://www.threads.com/t/DgW20N5Abgb": {
     "title": "@feelfree_ai: MIT가 실제 로봇 학습 없이 시뮬레이션 강화학습(RL)만으로 LLM이 로보...",
     "sent_at": "2026-12-01T14:15:56.249852+00:00"
@@ -1886,117 +1998,5 @@
   "https://www.threads.com/t/DfTV-fIAXR0": {
     "title": "@feelfree_ai: 마이크로소프트 연구진이 에이전트 하네스의 품질은 높이면서 비용은 대폭 낮추는 최적화 기법 'ParetoSaddler'를 공개했습니다. 탐색 단계마다 ...",
     "sent_at": "2026-11-04T04:50:15.437242+00:00"
-  },
-  "https://d2.naver.com/news/1095957": {
-    "title": "FE News 26년 11월 소식을 전해드립니다.",
-    "sent_at": "2026-11-04T04:49:59.818716+00:00"
-  },
-  "01M6GJ3RNQ17SDPWXJVW49JAFW": {
-    "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
-    "sent_at": "2026-11-04T04:49:56.171523+00:00"
-  },
-  "https://huggingface.co/blog/transformers-mic": {
-    "title": "Transformers Model Integration Contracts",
-    "sent_at": "2026-11-04T04:49:54.832434+00:00"
-  },
-  "https://huggingface.co/blog/cwe-bench": {
-    "title": "CWE-bench v2: More coverage, quality, and transparency",
-    "sent_at": "2026-11-04T04:49:54.468346+00:00"
-  },
-  "https://huggingface.co/blog/ibm-research/palette-deck-building": {
-    "title": "Palette: teaching a small model to build decks in your design language",
-    "sent_at": "2026-11-04T04:49:54.103245+00:00"
-  },
-  "https://huggingface.co/blog/allenai/statebench": {
-    "title": "StateBench: Testing how language models track state changes over long documents",
-    "sent_at": "2026-11-04T04:49:53.740103+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99615": {
-    "title": "Cities Worldwide Build and Scale AI Services With NVIDIA Physical and Agentic AI",
-    "sent_at": "2026-11-04T04:49:49.559584+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99605": {
-    "title": "AI Is Changing How Semiconductor Fabs Work — and Engineers Are Moving Faster Because of It",
-    "sent_at": "2026-11-04T04:49:49.181924+00:00"
-  },
-  "https://engineering.fb.com/?p=24926": {
-    "title": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
-    "sent_at": "2026-11-04T04:49:47.190416+00:00"
-  },
-  "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer": {
-    "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-    "sent_at": "2026-11-04T04:49:46.279918+00:00"
-  },
-  "https://openai.com/index/heimstaden": {
-    "title": "Heimstaden is changing residential real estate management with AI",
-    "sent_at": "2026-11-04T04:49:45.920774+00:00"
-  },
-  "https://openai.com/index/cisco-cyber": {
-    "title": "How Cisco defends at machine speed with OpenAI",
-    "sent_at": "2026-11-04T04:49:45.560452+00:00"
-  },
-  "https://openai.com/index/accelerating-engineering-for-the-physical-world": {
-    "title": "Accelerating engineering for the physical world",
-    "sent_at": "2026-11-04T04:49:45.194513+00:00"
-  },
-  "https://github.blog/?p=99955": {
-    "title": "Arnis turns any place on Earth into a Minecraft world",
-    "sent_at": "2026-11-04T04:49:33.699149+00:00"
-  },
-  "https://techcrunch.com/?p=3184699": {
-    "title": "Hiding inside Palantir’s skyrocketing quarter is a foreboding signal",
-    "sent_at": "2026-11-04T04:49:33.071581+00:00"
-  },
-  "https://techcrunch.com/?p=3184842": {
-    "title": "Ted Schlein’s Ballistic Ventures seeks $490M for new funds amid AI-driven cybersecurity boom",
-    "sent_at": "2026-11-04T04:49:32.680011+00:00"
-  },
-  "https://techcrunch.com/?p=3184896": {
-    "title": "Data centers are turning to old jet engines as the wait for power grows",
-    "sent_at": "2026-11-04T04:49:32.314639+00:00"
-  },
-  "https://techcrunch.com/?p=3184891": {
-    "title": "Anthropic is working on a system to prove AI models’ identity",
-    "sent_at": "2026-11-04T04:49:31.113039+00:00"
-  },
-  "https://techcrunch.com/?p=3184575": {
-    "title": "India’s EloElo nabs $80M from NBCUniversal to bet on the country’s rising microdrama market",
-    "sent_at": "2026-11-04T04:49:30.737030+00:00"
-  },
-  "https://www.threads.com/t/DfO7E05ATe8": {
-    "title": "@feelfree_ai: AI 에이전트의 지식 그래프에서 시간에 따라 변하는 팩트와 맥락을 ᄎ...",
-    "sent_at": "2026-11-03T05:20:54.164205+00:00"
-  },
-  "https://www.threads.com/t/DfQSBPUk6Gz": {
-    "title": "@feelfree_ai: 벡터 DB나 별도 인덱스 없이 기본적인 BM25와 grep만으로도 에이전틱 RAG...",
-    "sent_at": "2026-11-03T05:20:53.770122+00:00"
-  },
-  "https://www.threads.com/t/DfRBX9CAXv1": {
-    "title": "@feelfree_ai: 허깅페이스에서 온디바이스 AI 배포 시 가장 까다로웠던 모델 변환과 ...",
-    "sent_at": "2026-11-03T05:20:53.390955+00:00"
-  },
-  "https://d2.naver.com/helloworld/2265641": {
-    "title": "컨테이너처럼 쓰고, VM처럼 격리하기",
-    "sent_at": "2026-11-03T05:20:38.131724+00:00"
-  },
-  "https://d2.naver.com/helloworld/9639872": {
-    "title": "딸깍으로 안되는 Multi-interest 개발기",
-    "sent_at": "2026-11-03T05:20:37.764286+00:00"
-  },
-  "a75ee10f33f51c28e1b3189dc509cb78f1c8eaa7": {
-    "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
-    "sent_at": "2026-11-03T05:20:33.133686+00:00"
-  },
-  "01M5J4YTFMTRT7PG1Y8HAPNPYG": {
-    "title": "How we halved DNS build delay and cut memory use by 85%",
-    "sent_at": "2026-11-03T05:20:32.336018+00:00"
-  },
-  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/": {
-    "title": "The latest AI news we announced in October 2026",
-    "sent_at": "2026-11-03T05:20:30.261760+00:00"
-  },
-  "https://openai.com/index/lifeval": {
-    "title": "LifeVal",
-    "sent_at": "2026-11-03T05:20:29.586270+00:00"
   }
 }
