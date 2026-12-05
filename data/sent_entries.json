@@ -1,4 +1,48 @@
 {
+  "https://www.threads.com/t/DgivLG3E2Xv": {
+    "title": "@feelfree_ai: 스스로를 개선하는 AI 에이전트가 개선 능력 자체도 키울 수 있는지 ...",
+    "sent_at": "2026-12-05T05:59:44.391293+00:00"
+  },
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "sent_at": "2026-12-05T05:59:27.775152+00:00"
+  },
+  "https://engineering.fb.com/?p=25176": {
+    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+    "sent_at": "2026-12-05T05:59:26.632704+00:00"
+  },
+  "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "sent_at": "2026-12-05T05:59:25.566686+00:00"
+  },
+  "https://openai.com/index/expanding-ai-access-california-government": {
+    "title": "Expanding AI access for California’s public servants",
+    "sent_at": "2026-12-05T05:59:25.112041+00:00"
+  },
+  "https://goddaehee.tistory.com/670": {
+    "title": "클로드 MCP 대규모 업데이트: MCP 스킬(Skills)&middot;백그라운드 작업(Tasks)&middot;확인 창(Elicitation) 사용법(기존 MCP와 무엇이 다른가?)",
+    "sent_at": "2026-12-05T05:59:22.824855+00:00"
+  },
+  "https://techcrunch.com/?p=3195408": {
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "sent_at": "2026-12-05T05:59:17.535439+00:00"
+  },
+  "https://techcrunch.com/?p=3195549": {
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "sent_at": "2026-12-05T05:59:17.087553+00:00"
+  },
+  "https://techcrunch.com/?p=3195550": {
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "sent_at": "2026-12-05T05:59:16.521657+00:00"
+  },
+  "https://techcrunch.com/?p=3195443": {
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "sent_at": "2026-12-05T05:59:16.077827+00:00"
+  },
+  "https://techcrunch.com/?p=3195652": {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "sent_at": "2026-12-05T05:59:15.643178+00:00"
+  },
   "https://www.threads.com/t/DggbK4tkkNg": {
     "title": "@feelfree_ai: 메타가 실제 광고 검색 시스템에 강화학습을 적용해 앱 광고 해...",
     "sent_at": "2026-12-04T12:56:40.935845+00:00"
@@ -1954,49 +1998,5 @@
   "https://techcrunch.com/?p=3186051": {
     "title": "Crusoe sells troubled Wyoming data center project to Google",
     "sent_at": "2026-11-07T04:38:28.916054+00:00"
-  },
-  "https://techcrunch.com/?p=3186018": {
-    "title": "From the front row to the hot seat — what the midterms mean for Big Tech",
-    "sent_at": "2026-11-07T04:38:28.398108+00:00"
-  },
-  "https://www.threads.com/t/DfXGOfCgVym": {
-    "title": "@feelfree_ai: AI가 스스로 LLM 사후 학습(Post-training)까지 수행하도록 훈련하는 RSI-Dojo가 공개되며, 35B 규모 모델로 GPT 5.5 및 GLM-5.2 수준의 성능을 ...",
-    "sent_at": "2026-11-06T05:05:17.493526+00:00"
-  },
-  "https://www.threads.com/t/DfYKQNfgaH1": {
-    "title": "@feelfree_ai: 카네기멜론대에서 코딩 에이전트의 LLM 압축 능력을 평가하는 CompressionBench를 공개했는데, Claude가 244GB짜리 Qwen3.5-122B 모델을 8시간 만...",
-    "sent_at": "2026-11-06T05:05:16.967980+00:00"
-  },
-  "https://www.threads.com/t/DfYcrZ0gSH7": {
-    "title": "@feelfree_ai: 구글이 사내 수천 명의 엔지니어가 AI의 부실한 코드 작성을 막기 위해 사용 중인 'Elephant-Goldfish Model(EGM)' 플러그인을 오픈소스로 공개했...",
-    "sent_at": "2026-11-06T05:05:16.426622+00:00"
-  },
-  "https://d2.naver.com/helloworld/0627744": {
-    "title": "2026년과 이후 JavaScript의 동향 - 라이브러리와 프레임워크",
-    "sent_at": "2026-11-06T05:05:02.166764+00:00"
-  },
-  "01M6HXVSQY6XGPSH12AFMB81B9": {
-    "title": "Agents aren’t humans (but they kinda are)",
-    "sent_at": "2026-11-06T05:04:58.915188+00:00"
-  },
-  "https://huggingface.co/blog/phonon-tts": {
-    "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-    "sent_at": "2026-11-06T05:04:56.878436+00:00"
-  },
-  "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation": {
-    "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-    "sent_at": "2026-11-06T05:04:56.353493+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99635": {
-    "title": "‘Hogwarts Legacy’ Gets a Magical NVIDIA DLSS 5 Upgrade on GeForce NOW",
-    "sent_at": "2026-11-06T05:04:54.478568+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99648": {
-    "title": "More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge",
-    "sent_at": "2026-11-06T05:04:53.968498+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99663": {
-    "title": "The Wizard of Open Weights: Chris Alexiuk Makes AI Easy With Open Models",
-    "sent_at": "2026-11-06T05:04:53.459799+00:00"
   }
 }
