@@ -1,4 +1,32 @@
 {
+  "https://www.threads.com/t/DgkCRT9kt99": {
+    "title": "@feelfree_ai: Trelis가 음성 비서 환경에서 Qwen 3.5 4B 베이스 모델보다 툴 콜링 성능이 ...",
+    "sent_at": "2026-12-06T05:48:31.776144+00:00"
+  },
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "sent_at": "2026-12-06T05:48:14.567031+00:00"
+  },
+  "https://techcrunch.com/?p=3178986": {
+    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+    "sent_at": "2026-12-06T05:48:07.019989+00:00"
+  },
+  "https://techcrunch.com/?p=3195721": {
+    "title": "Jensen Huang does not recall",
+    "sent_at": "2026-12-06T05:48:06.602873+00:00"
+  },
+  "https://techcrunch.com/?p=3195491": {
+    "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+    "sent_at": "2026-12-06T05:48:06.173866+00:00"
+  },
+  "https://techcrunch.com/?p=3195729": {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "sent_at": "2026-12-06T05:48:05.740083+00:00"
+  },
+  "https://techcrunch.com/?p=3195735": {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "sent_at": "2026-12-06T05:48:05.308328+00:00"
+  },
   "https://www.threads.com/t/DgivLG3E2Xv": {
     "title": "@feelfree_ai: 스스로를 개선하는 AI 에이전트가 개선 능력 자체도 키울 수 있는지 ...",
     "sent_at": "2026-12-05T05:59:44.391293+00:00"
@@ -1970,33 +1998,5 @@
   "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
     "title": "Measuring how AI agents handle everyday wet-lab science",
     "sent_at": "2026-11-07T04:38:39.769955+00:00"
-  },
-  "https://openai.com/index/partnering-with-hacktron": {
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-    "sent_at": "2026-11-07T04:38:39.267782+00:00"
-  },
-  "https://goddaehee.tistory.com/652": {
-    "title": "개인정보처리방침 (갓댐 블로그 자동수집)",
-    "sent_at": "2026-11-07T04:38:36.806445+00:00"
-  },
-  "https://github.blog/?p=100047": {
-    "title": "Beyond code generation: A developer’s guide to agentic engineering",
-    "sent_at": "2026-11-07T04:38:31.353025+00:00"
-  },
-  "https://techcrunch.com/?p=3185905": {
-    "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-    "sent_at": "2026-11-07T04:38:30.515936+00:00"
-  },
-  "https://techcrunch.com/?p=3186020": {
-    "title": "The Duo apps are coming, says Apple",
-    "sent_at": "2026-11-07T04:38:29.979015+00:00"
-  },
-  "https://techcrunch.com/?p=3186034": {
-    "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-    "sent_at": "2026-11-07T04:38:29.439614+00:00"
-  },
-  "https://techcrunch.com/?p=3186051": {
-    "title": "Crusoe sells troubled Wyoming data center project to Google",
-    "sent_at": "2026-11-07T04:38:28.916054+00:00"
   }
 }
