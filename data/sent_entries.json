@@ -1,4 +1,40 @@
 {
+  "https://www.threads.com/t/DgmKZYEES--": {
+    "title": "@feelfree_ai: 기존 탐지 룰에 단 하나도 걸리지 않는다는 경고로 주목받는 AI Agen...",
+    "sent_at": "2026-12-07T06:12:08.404468+00:00"
+  },
+  "https://www.threads.com/t/Dgmy2AVEvhm": {
+    "title": "@feelfree_ai: Vapi와 Retell을 대체할 오픈소스 음성 AI 에이전트 플랫폼 Dograh AI가 프로더...",
+    "sent_at": "2026-12-07T06:12:07.920040+00:00"
+  },
+  "https://www.threads.com/t/DgoDguBEt6H": {
+    "title": "@feelfree_ai: 마이크로소프트 CEO 사티아 나델라가 '천재들로 가득한 데이터센터만으...",
+    "sent_at": "2026-12-07T06:12:07.470666+00:00"
+  },
+  "https://www.threads.com/t/DgobxiMksqy": {
+    "title": "@feelfree_ai: FBI도 경고한 AI 에이전트 자동 침투 공격에 대응하는 ThreatDefence의 오픈...",
+    "sent_at": "2026-12-07T06:12:07.010387+00:00"
+  },
+  "https://techcrunch.com/?p=3195745": {
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "sent_at": "2026-12-07T06:11:41.998587+00:00"
+  },
+  "https://techcrunch.com/?p=3195538": {
+    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+    "sent_at": "2026-12-07T06:11:41.559486+00:00"
+  },
+  "https://techcrunch.com/?p=3195780": {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "sent_at": "2026-12-07T06:11:41.116481+00:00"
+  },
+  "https://techcrunch.com/?p=3195784": {
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "sent_at": "2026-12-07T06:11:40.677943+00:00"
+  },
+  "https://techcrunch.com/?p=3195787": {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "sent_at": "2026-12-07T06:11:40.206691+00:00"
+  },
   "https://www.threads.com/t/DgkCRT9kt99": {
     "title": "@feelfree_ai: Trelis가 음성 비서 환경에서 Qwen 3.5 4B 베이스 모델보다 툴 콜링 성능이 ...",
     "sent_at": "2026-12-06T05:48:31.776144+00:00"
@@ -1962,41 +1998,5 @@
   "https://techcrunch.com/?p=3143658": {
     "title": "Parents want safer phones for kids. These companies are answering the call.",
     "sent_at": "2026-11-08T04:26:13.484593+00:00"
-  },
-  "https://techcrunch.com/?p=3186087": {
-    "title": "Megaspeed exec was recruited to spy on Nvidia CEO, according to US intelligence memo",
-    "sent_at": "2026-11-08T04:26:12.909158+00:00"
-  },
-  "https://techcrunch.com/?p=3186091": {
-    "title": "After the midterms, things are looking rocky for Elon Musk and data centers",
-    "sent_at": "2026-11-08T04:26:12.351025+00:00"
-  },
-  "https://www.threads.com/t/DfZgvPKgS72": {
-    "title": "@feelfree_ai: 모델 가중치 수정이나 상위 교사 모델 없이 스스로 학습해 법률 태ᄉ...",
-    "sent_at": "2026-11-07T04:39:01.558648+00:00"
-  },
-  "https://www.threads.com/t/DfanPlBgZZ_": {
-    "title": "@feelfree_ai: 단일 GPU에서 8B 모델 에이전트 450개를 1시간 구동해 딥마인드 AlphaEvolve의 ...",
-    "sent_at": "2026-11-07T04:39:01.035020+00:00"
-  },
-  "01M6PDR60R01B25PZF6REB72W3": {
-    "title": "The post-quantum future of web privacy",
-    "sent_at": "2026-11-07T04:38:45.294727+00:00"
-  },
-  "https://huggingface.co/blog/open-asr-leaderboard-liva": {
-    "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-    "sent_at": "2026-11-07T04:38:43.719852+00:00"
-  },
-  "https://huggingface.co/blog/allenai/toyblocks": {
-    "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-    "sent_at": "2026-11-07T04:38:43.218439+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99702": {
-    "title": "How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks",
-    "sent_at": "2026-11-07T04:38:41.328854+00:00"
-  },
-  "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "sent_at": "2026-11-07T04:38:39.769955+00:00"
   }
 }
