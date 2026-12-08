@@ -1,4 +1,76 @@
 {
+  "https://www.threads.com/t/DgpK_gakrOd": {
+    "title": "@feelfree_ai: AI 에이전트로 영상을 바이브 코딩할 수 있는 프레임워크 fframes가 해당 제작자 기준 Remotion 대비 30배 이상 빠른 렌더링 속도를 보여준다고 ...",
+    "sent_at": "2026-12-08T09:49:06.163549+00:00"
+  },
+  "https://www.threads.com/t/DgqslrQEgPm": {
+    "title": "@feelfree_ai: 허깅페이스가 약 10달러 비용으로 로컬 코딩 에이전트용 하네스 어댑터를 학습하는 RL 레시피를 공개했습니다. 기본 모델은 고정한 채 LoRA만으로...",
+    "sent_at": "2026-12-08T09:49:05.658545+00:00"
+  },
+  "https://www.threads.com/t/DgrFVLgErEg": {
+    "title": "@feelfree_ai: 엔비디아, 오픈AI, 마이크로소프트, 노션이 AI 에이전트용 '상호운용 컨텍스트 표준(Interoperable Context)'을 공동 추진하기 위해 손을 잡았습...",
+    "sent_at": "2026-12-08T09:49:05.204094+00:00"
+  },
+  "https://d2.naver.com/helloworld/3643442": {
+    "title": "에이전트, 개념부터 같이 정리해봐요 - 워크플로와 하네스, 도구",
+    "sent_at": "2026-12-08T09:48:51.512855+00:00"
+  },
+  "https://medium.com/p/b5f3e838b56d": {
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "sent_at": "2026-12-08T09:48:46.977897+00:00"
+  },
+  "https://huggingface.co/blog/harness-adapters-for-all": {
+    "title": "Harness Adapters for All, Now!",
+    "sent_at": "2026-12-08T09:48:46.152887+00:00"
+  },
+  "https://huggingface.co/blog/ssh-post-quantum": {
+    "title": "Post-quantum SSH on the Hub",
+    "sent_at": "2026-12-08T09:48:45.700967+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100514": {
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "sent_at": "2026-12-08T09:48:43.892900+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100509": {
+    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "sent_at": "2026-12-08T09:48:43.448164+00:00"
+  },
+  "https://engineering.fb.com/?p=25146": {
+    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "sent_at": "2026-12-08T09:48:41.658514+00:00"
+  },
+  "https://engineering.fb.com/?p=25214": {
+    "title": "Meta Is Contributing Velox to the Linux Foundation",
+    "sent_at": "2026-12-08T09:48:41.152898+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "sent_at": "2026-12-08T09:48:39.315767+00:00"
+  },
+  "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "sent_at": "2026-12-08T09:48:32.677592+00:00"
+  },
+  "https://techcrunch.com/?p=3196093": {
+    "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+    "sent_at": "2026-12-08T09:48:31.958016+00:00"
+  },
+  "https://techcrunch.com/?p=3196015": {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "sent_at": "2026-12-08T09:48:31.496127+00:00"
+  },
+  "https://techcrunch.com/?p=3196131": {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "sent_at": "2026-12-08T09:48:31.012575+00:00"
+  },
+  "https://techcrunch.com/?p=3196016": {
+    "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+    "sent_at": "2026-12-08T09:48:30.524318+00:00"
+  },
+  "https://techcrunch.com/?p=3196240": {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "sent_at": "2026-12-08T09:48:30.039387+00:00"
+  },
   "https://www.threads.com/t/DgmKZYEES--": {
     "title": "@feelfree_ai: 기존 탐지 룰에 단 하나도 걸리지 않는다는 경고로 주목받는 AI Agen...",
     "sent_at": "2026-12-07T06:12:08.404468+00:00"
@@ -1926,77 +1998,5 @@
   "https://www.threads.com/t/Dfe5VMLgVtg": {
     "title": "@feelfree_ai: 구글에서 코딩 에이전트의 머신러닝 실험 재현 성공률을 76.4%에서 92.6%까지 끌어올리고 API 비용은 19.7% 절감해 주는 'ReproBridge' 연구를 공...",
     "sent_at": "2026-11-09T04:39:35.140814+00:00"
-  },
-  "https://www.threads.com/t/Dffz3AiAY1G": {
-    "title": "@feelfree_ai: 베이징대 연구진이 라즈베리파이 5에서 추론 속도 저하 없이 MoE 모델의 정확도를 12.5% 끌어올린 동적 양자화 기법 'MatMoE'를 공개했습니다. 기...",
-    "sent_at": "2026-11-09T04:39:34.485975+00:00"
-  },
-  "https://d2.naver.com/helloworld/4293206": {
-    "title": "로그인 화면, 이제 만들지 마세요 - n3r OIDC",
-    "sent_at": "2026-11-09T04:39:21.191279+00:00"
-  },
-  "https://engineering.atspotify.com/?p=3ak5D3CnpWDbDfHK66OFCF": {
-    "title": "Introducing: Spotify Technology. Proven at Spotify, now yours.",
-    "sent_at": "2026-11-09T04:39:16.842098+00:00"
-  },
-  "https://blogs.nvidia.com/?p=98677": {
-    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "sent_at": "2026-11-09T04:39:15.551959+00:00"
-  },
-  "https://goddaehee.tistory.com/654": {
-    "title": "Buzz 1편. Codex 연결부터 친구초대와 버그 티켓 만들기까지",
-    "sent_at": "2026-11-09T04:39:13.463841+00:00"
-  },
-  "https://techcrunch.com/?p=3186115": {
-    "title": "Sequoia partners reportedly blindsided when Roelof Botha joined SpaceX board",
-    "sent_at": "2026-11-09T04:39:06.262775+00:00"
-  },
-  "https://techcrunch.com/?p=3185903": {
-    "title": "Coordinated disturbances haunt grids worldwide. Here’s how researchers solved the mystery.",
-    "sent_at": "2026-11-09T04:39:05.907126+00:00"
-  },
-  "https://techcrunch.com/?p=3185633": {
-    "title": "If Snap’s Specs are still ridiculously expensive, they’re also a lot more comfortable than they used to be",
-    "sent_at": "2026-11-09T04:39:05.552203+00:00"
-  },
-  "https://techcrunch.com/?p=3186128": {
-    "title": "Nvidia will investigate CEO Jensen Huang’s relationship with possible Chinese spy",
-    "sent_at": "2026-11-09T04:39:05.191616+00:00"
-  },
-  "https://techcrunch.com/?p=3102406": {
-    "title": "Apps to distract you from the endless cycle of doomscrolling",
-    "sent_at": "2026-11-09T04:39:04.833086+00:00"
-  },
-  "https://www.threads.com/t/Dfb1nRAAdy7": {
-    "title": "@feelfree_ai: 하버드대 연구진이 LLM 서빙의 KV 블록 프리픽스 캐시를 빠르게 검증할 수 있는 시뮬레이터 'PrefixSim'을 오픈소스로 공개했습니다. 단순 캐시 ...",
-    "sent_at": "2026-11-08T04:26:47.238537+00:00"
-  },
-  "https://www.threads.com/t/DfcGe4uAfkM": {
-    "title": "@feelfree_ai: 벡터 검색, 그래프 네트워크, SQL을 단 하나의 임베딩 데이터베이스로 통합해 RAG와 에이전트 워크플로우를 구축할 수 있는 오픈소스 파이썬 프레...",
-    "sent_at": "2026-11-08T04:26:46.669261+00:00"
-  },
-  "https://www.threads.com/t/Dfd0zrSAeBl": {
-    "title": "@feelfree_ai: 앤트로픽이 이번 금요일에 AI 에이전트 성능을 좌우하는 핵심 레버인 '에이전트 메모리 시스템'의 작동 구조와 설계 원칙을 공개했습니다. 세션 ...",
-    "sent_at": "2026-11-08T04:26:46.083524+00:00"
-  },
-  "https://engineering.atspotify.com/?p=4Q95CxFeg0bPD9rsoBjQuk": {
-    "title": "Portal by Spotify cut my Claude Code token usage by 90%",
-    "sent_at": "2026-11-08T04:26:26.852307+00:00"
-  },
-  "https://goddaehee.tistory.com/653": {
-    "title": "멀티에이전트 오케스트레이션이란? 언제 나누고 어떻게 맡길까(하네스&middot;루프&middot;그래프 다음은 '조장'이다 멀티에이전트 오케스트레이션 팩트체크)",
-    "sent_at": "2026-11-08T04:26:20.713749+00:00"
-  },
-  "https://techcrunch.com/?p=3185881": {
-    "title": "Amazon’s new basic Kindle proves you don’t need all the bells and whistles",
-    "sent_at": "2026-11-08T04:26:14.639907+00:00"
-  },
-  "https://techcrunch.com/?p=3186084": {
-    "title": "Binance CFO is leaving to ‘pursue a new venture’ after $6.3 billion hack",
-    "sent_at": "2026-11-08T04:26:14.077902+00:00"
-  },
-  "https://techcrunch.com/?p=3143658": {
-    "title": "Parents want safer phones for kids. These companies are answering the call.",
-    "sent_at": "2026-11-08T04:26:13.484593+00:00"
   }
 }
