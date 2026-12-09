@@ -1,4 +1,80 @@
 {
+  "https://www.threads.com/t/DgtRm3NEmlm": {
+    "title": "@feelfree_ai: 한양대 연구팀 실험 결과, AGENTS.md에 안전 규칙을 넣어둬도 코딩 에이전트가 38%의 실행에서 이를 어기는 것으로 나타났습니다. 대화 압축을 거...",
+    "sent_at": "2026-12-09T09:38:34.543378+00:00"
+  },
+  "https://www.threads.com/t/DgtuwQ9kv94": {
+    "title": "@feelfree_ai: UC 버클리의 HarnessTax 연구에 따르면, Claude Code의 첫 요청 약 33,500토큰 중 실제 작업은 약 600토큰뿐이며 하네스에 따라 비용이 최대 5.1...",
+    "sent_at": "2026-12-09T09:38:34.072910+00:00"
+  },
+  "https://d2.naver.com/helloworld/1793962": {
+    "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF 다시 만든 n3r Egress Gateway",
+    "sent_at": "2026-12-09T09:38:21.791044+00:00"
+  },
+  "https://d2.naver.com/helloworld/0483461": {
+    "title": "Kubernetes에서 HBase WAL 저장소 고르기",
+    "sent_at": "2026-12-09T09:38:21.326966+00:00"
+  },
+  "01M9BAS3A39BVKQEGXYXT8J8KX": {
+    "title": "Making sites using Cloudflare easier to find",
+    "sent_at": "2026-12-09T09:38:16.612975+00:00"
+  },
+  "https://engineering.atspotify.com/?p=3ak5D3CnpWDbDfHK66OFCF": {
+    "title": "Introducing: Spotify Technology. Proven at Spotify, now yours.",
+    "sent_at": "2026-12-09T09:38:15.880321+00:00"
+  },
+  "https://huggingface.co/blog/allenai/specter3": {
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "sent_at": "2026-12-09T09:38:14.730145+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100538": {
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "sent_at": "2026-12-09T09:38:13.972770+00:00"
+  },
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "sent_at": "2026-12-09T09:38:13.026154+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": {
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "sent_at": "2026-12-09T09:38:12.575976+00:00"
+  },
+  "https://openai.com/index/millennium-expands-openai-access": {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "sent_at": "2026-12-09T09:38:10.690731+00:00"
+  },
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "sent_at": "2026-12-09T09:38:10.245406+00:00"
+  },
+  "https://openai.com/index/vulnerability-response-with-ai": {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "sent_at": "2026-12-09T09:38:09.755139+00:00"
+  },
+  "https://github.blog/secure-your-repository-in-two-minutes-gh-secure": {
+    "title": "Secure your repository in two minutes with gh secure",
+    "sent_at": "2026-12-09T09:38:01.471294+00:00"
+  },
+  "https://techcrunch.com/?p=3196625": {
+    "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+    "sent_at": "2026-12-09T09:38:00.682021+00:00"
+  },
+  "https://techcrunch.com/?p=3196571": {
+    "title": "Vevo is shutting down in 2027",
+    "sent_at": "2026-12-09T09:38:00.194880+00:00"
+  },
+  "https://techcrunch.com/?p=3196630": {
+    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "sent_at": "2026-12-09T09:37:59.750189+00:00"
+  },
+  "https://techcrunch.com/?p=3196616": {
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "sent_at": "2026-12-09T09:37:59.297216+00:00"
+  },
+  "https://techcrunch.com/?p=3196011": {
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "sent_at": "2026-12-09T09:37:58.850023+00:00"
+  },
   "https://www.threads.com/t/DgpK_gakrOd": {
     "title": "@feelfree_ai: AI 에이전트로 영상을 바이브 코딩할 수 있는 프레임워크 fframes가 해당 제작자 기준 Remotion 대비 30배 이상 빠른 렌더링 속도를 보여준다고 ...",
     "sent_at": "2026-12-08T09:49:06.163549+00:00"
@@ -1922,81 +1998,5 @@
   "https://engineering.atspotify.com/?p=31BrflfI7gi4xKTIY3gvyK": {
     "title": "AI Product Management at Spotify: A View From Three Angles",
     "sent_at": "2026-11-10T05:56:01.885716+00:00"
-  },
-  "https://medium.com/p/d7d85859d808": {
-    "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
-    "sent_at": "2026-11-10T05:56:00.080464+00:00"
-  },
-  "https://huggingface.co/blog/amazon/higher-order-pruning-experts": {
-    "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-    "sent_at": "2026-11-10T05:55:59.196606+00:00"
-  },
-  "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan": {
-    "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
-    "sent_at": "2026-11-10T05:55:58.760702+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99721": {
-    "title": "From Chips to Skills, NVIDIA and Korea Expand Sovereign AI Collaboration",
-    "sent_at": "2026-11-10T05:55:56.771728+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99736": {
-    "title": "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA",
-    "sent_at": "2026-11-10T05:55:56.327817+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99712": {
-    "title": "Korea Advances Physical AI Across Industries With NVIDIA",
-    "sent_at": "2026-11-10T05:55:55.891131+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99744": {
-    "title": "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum",
-    "sent_at": "2026-11-10T05:55:55.453031+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99751": {
-    "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-    "sent_at": "2026-11-10T05:55:55.012722+00:00"
-  },
-  "https://engineering.fb.com/?p=24955": {
-    "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
-    "sent_at": "2026-11-10T05:55:49.879703+00:00"
-  },
-  "https://openai.com/index/kuken": {
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "sent_at": "2026-11-10T05:55:48.792741+00:00"
-  },
-  "https://openai.com/index/coderabbit-codex-daybreak": {
-    "title": "CodeRabbit scales agentic software development and ships 20x more",
-    "sent_at": "2026-11-10T05:55:48.317749+00:00"
-  },
-  "https://openai.com/index/control-room": {
-    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-    "sent_at": "2026-11-10T05:55:47.851836+00:00"
-  },
-  "https://openai.com/index/chatgpt-enterprise-aws-marketplace": {
-    "title": "ChatGPT Enterprise now available in AWS Marketplace",
-    "sent_at": "2026-11-10T05:55:47.378761+00:00"
-  },
-  "https://techcrunch.com/?p=3186559": {
-    "title": "Hotel giant Wyndham exposed customer data after app security lapse",
-    "sent_at": "2026-11-10T05:55:37.992381+00:00"
-  },
-  "https://techcrunch.com/?p=3186628": {
-    "title": "Jensen Huang reportedly engaged a PR firm with a history of handling  high-profile sex scandals a year ago",
-    "sent_at": "2026-11-10T05:55:37.545559+00:00"
-  },
-  "https://techcrunch.com/?p=3186715": {
-    "title": "Anthropic reportedly plans to move forward with IPO plans",
-    "sent_at": "2026-11-10T05:55:37.100420+00:00"
-  },
-  "https://techcrunch.com/?p=3186594": {
-    "title": "Jensen Huang’s alleged honeypot scandal has inspired some top-notch memes",
-    "sent_at": "2026-11-10T05:55:36.632825+00:00"
-  },
-  "https://techcrunch.com/?p=3183699": {
-    "title": "California’s proposed ‘billionaire tax’ fails to pass",
-    "sent_at": "2026-11-10T05:55:36.164400+00:00"
-  },
-  "https://www.threads.com/t/Dfe5VMLgVtg": {
-    "title": "@feelfree_ai: 구글에서 코딩 에이전트의 머신러닝 실험 재현 성공률을 76.4%에서 92.6%까지 끌어올리고 API 비용은 19.7% 절감해 주는 'ReproBridge' 연구를 공...",
-    "sent_at": "2026-11-09T04:39:35.140814+00:00"
   }
 }
