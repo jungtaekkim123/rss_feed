@@ -1,4 +1,104 @@
 {
+  "https://www.threads.com/t/Dgwcr8vEVag": {
+    "title": "@feelfree_ai: 파인튜닝 없이 원본 오디오를 고품질 임베딩으로 바로 뽑아주는 Qwen 패밀리의 새 모델, Qwen-Audio-3.1-Jev가 공개됐습니다. 생성 모델이 아닌 q...",
+    "sent_at": "2026-12-10T12:59:12.109423+00:00"
+  },
+  "https://toss.tech/article/challenge2026": {
+    "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+    "sent_at": "2026-12-10T12:59:01.227799+00:00"
+  },
+  "01M8VY9KRYF49Y5TK1GZGQQ4RY": {
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "sent_at": "2026-12-10T12:58:54.805796+00:00"
+  },
+  "01M992J6W8J9NDKMKK6VP06R2N": {
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "sent_at": "2026-12-10T12:58:54.291776+00:00"
+  },
+  "01M9E1GQ89DDRC93M5F61XSVZG": {
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "sent_at": "2026-12-10T12:58:53.777576+00:00"
+  },
+  "01M9E8ZHG901ABAC66BX8J1QTE": {
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+    "sent_at": "2026-12-10T12:58:53.266088+00:00"
+  },
+  "https://medium.com/p/d7d85859d808": {
+    "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
+    "sent_at": "2026-12-10T12:58:49.071551+00:00"
+  },
+  "https://huggingface.co/blog/recall-eval": {
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "sent_at": "2026-12-10T12:58:47.950204+00:00"
+  },
+  "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "sent_at": "2026-12-10T12:58:47.433960+00:00"
+  },
+  "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "sent_at": "2026-12-10T12:58:46.920752+00:00"
+  },
+  "https://huggingface.co/blog/qvac/transcribepsy2": {
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "sent_at": "2026-12-10T12:58:46.414747+00:00"
+  },
+  "https://engineering.fb.com/?p=25239": {
+    "title": "Battery Life Engineering for AI Glasses",
+    "sent_at": "2026-12-10T12:58:41.874970+00:00"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/": {
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "sent_at": "2026-12-10T12:58:40.944362+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "sent_at": "2026-12-10T12:58:40.437413+00:00"
+  },
+  "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+    "title": "How much water and electricity does AI use?",
+    "sent_at": "2026-12-10T12:58:38.611376+00:00"
+  },
+  "https://openai.com/index/mazda-openai-automotive-design-astra": {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "sent_at": "2026-12-10T12:58:38.092167+00:00"
+  },
+  "https://openai.com/index/violence-interventions-in-chatgpt": {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "sent_at": "2026-12-10T12:58:37.583133+00:00"
+  },
+  "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program": {
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "sent_at": "2026-12-10T12:58:29.153549+00:00"
+  },
+  "https://github.blog/podcast-from-algoraves-to-quantum-computing": {
+    "title": "Creative coding from algoraves to quantum computing",
+    "sent_at": "2026-12-10T12:58:28.640097+00:00"
+  },
+  "https://github.blog/github-availability-report-november-2026": {
+    "title": "GitHub availability report: November 2026",
+    "sent_at": "2026-12-10T12:58:28.132770+00:00"
+  },
+  "https://techcrunch.com/?p=3197414": {
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "sent_at": "2026-12-10T12:58:25.153279+00:00"
+  },
+  "https://techcrunch.com/?p=3197412": {
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "sent_at": "2026-12-10T12:58:24.649024+00:00"
+  },
+  "https://techcrunch.com/?p=3197273": {
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "sent_at": "2026-12-10T12:58:24.144573+00:00"
+  },
+  "https://techcrunch.com/?p=3197455": {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "sent_at": "2026-12-10T12:58:23.634767+00:00"
+  },
+  "https://techcrunch.com/?p=3196905": {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "sent_at": "2026-12-10T12:58:23.129247+00:00"
+  },
   "https://www.threads.com/t/DgtRm3NEmlm": {
     "title": "@feelfree_ai: 한양대 연구팀 실험 결과, AGENTS.md에 안전 규칙을 넣어둬도 코딩 에이전트가 38%의 실행에서 이를 어기는 것으로 나타났습니다. 대화 압축을 거...",
     "sent_at": "2026-12-09T09:38:34.543378+00:00"
@@ -1898,105 +1998,5 @@
   "https://blogs.nvidia.com/?p=99833": {
     "title": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
     "sent_at": "2026-11-11T04:42:12.368403+00:00"
-  },
-  "https://engineering.fb.com/?p=24984": {
-    "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
-    "sent_at": "2026-11-11T04:42:10.477651+00:00"
-  },
-  "https://engineering.fb.com/?p=24976": {
-    "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
-    "sent_at": "2026-11-11T04:42:09.993711+00:00"
-  },
-  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/": {
-    "title": "Google Cloud launches Gemini for healthcare.",
-    "sent_at": "2026-11-11T04:42:08.058915+00:00"
-  },
-  "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/": {
-    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-    "sent_at": "2026-11-11T04:42:07.584008+00:00"
-  },
-  "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/": {
-    "title": "Gemini Intelligence: New features, on more devices",
-    "sent_at": "2026-11-11T04:42:07.107298+00:00"
-  },
-  "https://openai.com/index/ai-effect-on-freelance-work": {
-    "title": "Work at the Frontier: AI’s effect on freelance work",
-    "sent_at": "2026-11-11T04:42:03.777452+00:00"
-  },
-  "https://openai.com/index/closing-ai-guidance-gap-education": {
-    "title": "Closing the AI guidance gap in education",
-    "sent_at": "2026-11-11T04:42:03.310705+00:00"
-  },
-  "https://openai.com/index/introducing-businesses-chatgpt": {
-    "title": "Introducing Businesses in ChatGPT",
-    "sent_at": "2026-11-11T04:42:02.848655+00:00"
-  },
-  "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life": {
-    "title": "Helping caregivers use AI in everyday life",
-    "sent_at": "2026-11-11T04:42:02.385968+00:00"
-  },
-  "https://openai.com/index/gilbert-tobin-sam-nickless": {
-    "title": "Gilbert + Tobin rethinks the business of law with AI",
-    "sent_at": "2026-11-11T04:42:01.825896+00:00"
-  },
-  "https://github.blog/?p=100077": {
-    "title": "Git security vulnerabilities announced",
-    "sent_at": "2026-11-11T04:41:50.002622+00:00"
-  },
-  "https://techcrunch.com/?p=3187159": {
-    "title": "X-energy gets green light to build its first small modular nuclear reactors",
-    "sent_at": "2026-11-11T04:41:49.304522+00:00"
-  },
-  "https://techcrunch.com/?p=3187132": {
-    "title": "Proximal Ventures raises debut fund to back startups bringing AI to drug development",
-    "sent_at": "2026-11-11T04:41:48.838199+00:00"
-  },
-  "https://techcrunch.com/?p=3187145": {
-    "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-    "sent_at": "2026-11-11T04:41:48.377003+00:00"
-  },
-  "https://techcrunch.com/?p=3187116": {
-    "title": "OpenAI acquires Odessia, travel startup created by Sonder founder",
-    "sent_at": "2026-11-11T04:41:47.911615+00:00"
-  },
-  "https://techcrunch.com/?p=3187194": {
-    "title": "X launches its own clipping feature to spur influencer engagement",
-    "sent_at": "2026-11-11T04:41:47.450931+00:00"
-  },
-  "https://www.threads.com/t/Dfg5zIAgXU-": {
-    "title": "@feelfree_ai: 코딩 에이전트를 활용해 LLM 서빙 시뮬레이터를 자동으로 확장하느...",
-    "sent_at": "2026-11-10T05:56:24.253377+00:00"
-  },
-  "https://www.threads.com/t/Dfir-yHgU3n": {
-    "title": "@feelfree_ai: 마이크로소프트 연구진이 장시간 실행되는 AI 에이전트가 스스로 하ᄂ...",
-    "sent_at": "2026-11-10T05:56:23.794137+00:00"
-  },
-  "https://www.threads.com/t/Dfi3gEqgSLv": {
-    "title": "@feelfree_ai: 개발자가 미리 짜둔 고정 플랜 없이도 멀티 에이전트가 스스로 협어...",
-    "sent_at": "2026-11-10T05:56:23.344654+00:00"
-  },
-  "https://www.threads.com/t/DfjMIVpAQfQ": {
-    "title": "@feelfree_ai: 프랑스 마크롱 대통령 주도로 OpenAI, Anthropic, Microsoft, Mistral AI, Sakana AI 등 주요 AI 기...",
-    "sent_at": "2026-11-10T05:56:22.887518+00:00"
-  },
-  "https://toss.tech/article/taste": {
-    "title": "TASTE, 토스의 추천 파운데이션 플랫폼",
-    "sent_at": "2026-11-10T05:56:09.448349+00:00"
-  },
-  "https://d2.naver.com/helloworld/8644274": {
-    "title": "우리 팀만의 스펙 주도 개발 정착기",
-    "sent_at": "2026-11-10T05:56:06.379023+00:00"
-  },
-  "92fb165d30993e71e0cdd70801398f45f9518c7d": {
-    "title": "AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)",
-    "sent_at": "2026-11-10T05:56:03.436879+00:00"
-  },
-  "01M6SMASVYY5EVPJPHFF7WNPFG": {
-    "title": "Launching the Vite Ecosystem Fund",
-    "sent_at": "2026-11-10T05:56:02.647942+00:00"
-  },
-  "https://engineering.atspotify.com/?p=31BrflfI7gi4xKTIY3gvyK": {
-    "title": "AI Product Management at Spotify: A View From Three Angles",
-    "sent_at": "2026-11-10T05:56:01.885716+00:00"
   }
 }
