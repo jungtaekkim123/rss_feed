@@ -1,4 +1,112 @@
 {
+  "https://www.threads.com/t/DgxWPwXkrRH": {
+    "title": "@feelfree_ai: Qwen이 이미지, 영상, 텍스트에 이어 오디오까지 순수 코드로 통합 생성하는 Qwen-SVG를 공개했습니다. 도형은 <path>, 텍스트는 <text>, 움직임...",
+    "sent_at": "2026-12-11T13:41:03.077732+00:00"
+  },
+  "https://www.threads.com/t/Dgy0NfPkvca": {
+    "title": "@feelfree_ai: 허깅페이스가 코딩 에이전트를 위한 검증 가능한 강화학습(RL) 환경 1만 3천 개 이상과 프레임워크 Repo2RLEnv를 공개했습니다. 병합된 PR을 자체...",
+    "sent_at": "2026-12-11T13:41:02.618313+00:00"
+  },
+  "https://www.threads.com/t/DgzKIcGkZiA": {
+    "title": "@feelfree_ai: 예측 불가능한 실제 대화 속에서 보이스 에이전트를 테스트하는 실전 노하우를 다루는 Murf Voice Circle 마스터클래스가 12월 16일 수요일에 열...",
+    "sent_at": "2026-12-11T13:41:02.130681+00:00"
+  },
+  "01M9BK9W2RGC17Z6C4JKS91HRZ": {
+    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+    "sent_at": "2026-12-11T13:40:46.092010+00:00"
+  },
+  "01M9G236PV6Z0GYDH07XCK7K84": {
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "sent_at": "2026-12-11T13:40:45.620551+00:00"
+  },
+  "https://engineering.atspotify.com/?p=31BrflfI7gi4xKTIY3gvyK": {
+    "title": "AI Product Management at Spotify: A View From Three Angles",
+    "sent_at": "2026-12-11T13:40:43.812697+00:00"
+  },
+  "https://huggingface.co/blog/allenai/google-cloud-neurips": {
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "sent_at": "2026-12-11T13:40:42.377130+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+    "title": "The Open Data Behind Nemotron Models",
+    "sent_at": "2026-12-11T13:40:41.933354+00:00"
+  },
+  "https://huggingface.co/blog/hf-s3ream": {
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "sent_at": "2026-12-11T13:40:41.497763+00:00"
+  },
+  "https://huggingface.co/blog/training-swarms-part-2": {
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "sent_at": "2026-12-11T13:40:41.049524+00:00"
+  },
+  "https://blogs.nvidia.com/?p=98677": {
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "sent_at": "2026-12-11T13:40:36.913450+00:00"
+  },
+  "https://engineering.fb.com/?p=25225": {
+    "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+    "sent_at": "2026-12-11T13:40:36.143058+00:00"
+  },
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": {
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "sent_at": "2026-12-11T13:40:35.351169+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": {
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "sent_at": "2026-12-11T13:40:34.898278+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": {
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "sent_at": "2026-12-11T13:40:34.448861+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
+    "title": "New updates to SynthID Detector",
+    "sent_at": "2026-12-11T13:40:33.992991+00:00"
+  },
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+    "title": "Reconstructing molecular structures with AI",
+    "sent_at": "2026-12-11T13:40:29.983345+00:00"
+  },
+  "https://openai.com/policies/au-privacy-information": {
+    "title": "Additional privacy information for Australian users",
+    "sent_at": "2026-12-11T13:40:29.541715+00:00"
+  },
+  "https://openai.com/index/honoring-human-rights-defenders": {
+    "title": "Honoring human rights defenders",
+    "sent_at": "2026-12-11T13:40:29.106232+00:00"
+  },
+  "https://openai.com/index/investing-in-san-francisco-housing": {
+    "title": "Investing in San Francisco",
+    "sent_at": "2026-12-11T13:40:28.660958+00:00"
+  },
+  "https://goddaehee.tistory.com/671": {
+    "title": "나노 바나나 3 사용법: 물체 하나만 골라 고치는 선택 편집 (기존 이미지 AI와 무엇이 다른가?)",
+    "sent_at": "2026-12-11T13:40:23.975856+00:00"
+  },
+  "https://github.blog/update-on-the-may-2026-github-security-incident": {
+    "title": "Update on the May 2026 GitHub security incident",
+    "sent_at": "2026-12-11T13:40:18.058626+00:00"
+  },
+  "https://techcrunch.com/?p=3197768": {
+    "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+    "sent_at": "2026-12-11T13:40:17.399348+00:00"
+  },
+  "https://techcrunch.com/?p=3197820": {
+    "title": "It shouldn’t be this easy to launch an online smear campaign",
+    "sent_at": "2026-12-11T13:40:16.955587+00:00"
+  },
+  "https://techcrunch.com/?p=3197894": {
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "sent_at": "2026-12-11T13:40:16.462099+00:00"
+  },
+  "https://techcrunch.com/?p=3197923": {
+    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "sent_at": "2026-12-11T13:40:16.005887+00:00"
+  },
+  "https://techcrunch.com/?p=3197921": {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "sent_at": "2026-12-11T13:40:15.540947+00:00"
+  },
   "https://www.threads.com/t/Dgwcr8vEVag": {
     "title": "@feelfree_ai: 파인튜닝 없이 원본 오디오를 고품질 임베딩으로 바로 뽑아주는 Qwen 패밀리의 새 모델, Qwen-Audio-3.1-Jev가 공개됐습니다. 생성 모델이 아닌 q...",
     "sent_at": "2026-12-10T12:59:12.109423+00:00"
@@ -1890,113 +1998,5 @@
   "https://d2.naver.com/helloworld/2568242": {
     "title": "AI 산출물이 프로덕션이 되기까지-AI와 디자인시스템이 함께 일하는 법",
     "sent_at": "2026-11-12T05:44:54.330814+00:00"
-  },
-  "https://d2.naver.com/helloworld/6523094": {
-    "title": "Chaos Mesh로 Kubernetes 앱의 장애 내구성 검증하기",
-    "sent_at": "2026-11-12T05:44:53.890001+00:00"
-  },
-  "c0bd049236369d601a6a4b54035a912339948df0": {
-    "title": "Test your applications against AWS locally with AWS Emulator",
-    "sent_at": "2026-11-12T05:44:48.139767+00:00"
-  },
-  "01M742VWRK37TPYYPMXERSCWKN": {
-    "title": "Choosing QuePaxa, an unusual consensus algorithm",
-    "sent_at": "2026-11-12T05:44:47.325498+00:00"
-  },
-  "https://huggingface.co/blog/token-pooling": {
-    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-    "sent_at": "2026-11-12T05:44:45.906049+00:00"
-  },
-  "https://huggingface.co/blog/qvac/botpsy": {
-    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-    "sent_at": "2026-11-12T05:44:45.465771+00:00"
-  },
-  "https://engineering.fb.com/?p=25010": {
-    "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
-    "sent_at": "2026-11-12T05:44:43.087147+00:00"
-  },
-  "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/": {
-    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-    "sent_at": "2026-11-12T05:44:42.194969+00:00"
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/": {
-    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-    "sent_at": "2026-11-12T05:44:41.742238+00:00"
-  },
-  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/": {
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "sent_at": "2026-11-12T05:44:41.309237+00:00"
-  },
-  "https://openai.com/index/jiostar-vijay-seshadri": {
-    "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-    "sent_at": "2026-11-12T05:44:37.989638+00:00"
-  },
-  "https://openai.com/index/chatgpt-plus-for-veterans": {
-    "title": "ChatGPT Plus for veterans and servicemembers",
-    "sent_at": "2026-11-12T05:44:37.546090+00:00"
-  },
-  "https://goddaehee.tistory.com/656": {
-    "title": "[AI 기초 1화] 챗GPT를 네이버&middot;구글 검색창처럼 쓰면 손해 보는 이유: 검색엔진 vs 생성형 AI 결정적 차이",
-    "sent_at": "2026-11-12T05:44:34.922746+00:00"
-  },
-  "https://goddaehee.tistory.com/657": {
-    "title": "[AI 기초 2화] 사실 AI는 내 말뜻을 이해하지 못합니다: 박사님 아닌 '초고성능 자동완성 확률 계산기'의 원리",
-    "sent_at": "2026-11-12T05:44:34.477558+00:00"
-  },
-  "https://techcrunch.com/?post_type=tc_video&p=3187347": {
-    "title": "Why the data center you dread might never even be built",
-    "sent_at": "2026-11-12T05:44:26.764623+00:00"
-  },
-  "https://techcrunch.com/?p=3187540": {
-    "title": "Jensen Huang accused of having another affair — with an Nvidia exec",
-    "sent_at": "2026-11-12T05:44:26.303374+00:00"
-  },
-  "https://techcrunch.com/?p=3187556": {
-    "title": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
-    "sent_at": "2026-11-12T05:44:25.861294+00:00"
-  },
-  "https://techcrunch.com/?p=3186475": {
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "sent_at": "2026-11-12T05:44:25.413885+00:00"
-  },
-  "https://techcrunch.com/?p=3187615": {
-    "title": "Who could replace Jensen Huang? A highly unscientific list of possible successors",
-    "sent_at": "2026-11-12T05:44:24.971389+00:00"
-  },
-  "https://www.threads.com/t/DflU6BrAR3w": {
-    "title": "@feelfree_ai: 추가 학습이나 합성 데이터 없이도 소형 LLM의 긴 문맥 처리 능력으...",
-    "sent_at": "2026-11-11T04:42:34.702083+00:00"
-  },
-  "https://toss.tech/article/agent-platform-foundation": {
-    "title": "실행은 격리하고, 세션은 이어간다: 망분리 환경의 Agent Platform 설계기",
-    "sent_at": "2026-11-11T04:42:25.317224+00:00"
-  },
-  "https://d2.naver.com/helloworld/8562180": {
-    "title": "AI 스킬 만들기 10계명: Figma→Code 자동화 실전기",
-    "sent_at": "2026-11-11T04:42:22.290848+00:00"
-  },
-  "https://d2.naver.com/helloworld/3517874": {
-    "title": "Socket.IO 서버를 여러 Pod에서 운영하기",
-    "sent_at": "2026-11-11T04:42:21.827709+00:00"
-  },
-  "https://engineering.atspotify.com/?p=4ode0KMR0ZNP2v8r180XjX": {
-    "title": "Why Spotify Is Not Using Bayesian A/B Testing",
-    "sent_at": "2026-11-11T04:42:17.117794+00:00"
-  },
-  "https://huggingface.co/blog/decision": {
-    "title": "Decision Models in Hugging Face",
-    "sent_at": "2026-11-11T04:42:15.330237+00:00"
-  },
-  "https://huggingface.co/blog/hub-gcp-marketplace": {
-    "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-    "sent_at": "2026-11-11T04:42:14.872532+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99797": {
-    "title": "NVIDIA Expands Open Source Commitment With OpenShell Donation and New AI Infrastructure",
-    "sent_at": "2026-11-11T04:42:12.835034+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99833": {
-    "title": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
-    "sent_at": "2026-11-11T04:42:12.368403+00:00"
   }
 }
