@@ -1,4 +1,32 @@
 {
+  "https://www.threads.com/t/Dg3yaPOgjI_": {
+    "title": "@feelfree_ai: 샤오미가 GPU 메모리 5GB만 추가해 700B 모델을 22개 레이어 더 깊게 만들고도, 271GB가 드는 기존 복사 방식과 대등한 성능을 낸 MiMiMo를 공개...",
+    "sent_at": "2026-12-13T11:40:53.199402+00:00"
+  },
+  "https://www.threads.com/t/Dg4iRk6Erza": {
+    "title": "@feelfree_ai: 메타가 AI 에이전트의 연구 자동화 수준을 검증하는 벤치마크 Mini-Frontier-Lab을 공개했는데, 프론티어 에이전트 8종 중 최고 통과율이 단 3.4%...",
+    "sent_at": "2026-12-13T11:40:52.613909+00:00"
+  },
+  "https://techcrunch.com/?p=3198240": {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "sent_at": "2026-12-13T11:40:28.559920+00:00"
+  },
+  "https://techcrunch.com/?p=3197824": {
+    "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+    "sent_at": "2026-12-13T11:40:27.991221+00:00"
+  },
+  "https://techcrunch.com/?p=3195386": {
+    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "sent_at": "2026-12-13T11:40:27.448617+00:00"
+  },
+  "https://techcrunch.com/?p=3198274": {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "sent_at": "2026-12-13T11:40:26.880902+00:00"
+  },
+  "https://techcrunch.com/?p=3198278": {
+    "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+    "sent_at": "2026-12-13T11:40:26.313606+00:00"
+  },
   "https://www.threads.com/t/Dgz_nWIErQZ": {
     "title": "@feelfree_ai: Rust 기반 에이전트 하네스 Loop v0.7.1이 최소 메모리(중앙값 103 MiB)·토큰(38k)으로 유일하게 OOM 없이 통과하고 SWE-bench Lite 90.0%를 기...",
     "sent_at": "2026-12-12T13:40:58.031184+00:00"
@@ -1970,33 +1998,5 @@
   "https://www.threads.com/t/DfpGG7SAcyh": {
     "title": "@feelfree_ai: 엔비디아에서 SQL 에이전트가 데이터베이스 메타데이터를 완벽하게 이해할 수 있도록 돕는 오픈소스 라이브러리를 공개했습니다. 데이터베이스 스...",
     "sent_at": "2026-11-13T05:02:23.235387+00:00"
-  },
-  "https://www.threads.com/t/DfqVlipAdv7": {
-    "title": "@feelfree_ai: Liquid.ai에서 음성 처리 속도를 극적으로 끌어올린 74M 파라미터 규모의 스트리밍 오디오 코덱, LiquidCodec을 공개했습니다. 그룹화된 유한 스...",
-    "sent_at": "2026-11-13T05:02:22.785497+00:00"
-  },
-  "https://huggingface.co/blog/3d-lora-finetuning": {
-    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-    "sent_at": "2026-11-13T05:02:04.824740+00:00"
-  },
-  "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
-    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "sent_at": "2026-11-13T05:02:04.386492+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99861": {
-    "title": "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW",
-    "sent_at": "2026-11-13T05:02:02.405545+00:00"
-  },
-  "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/": {
-    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-    "sent_at": "2026-11-13T05:02:01.218970+00:00"
-  },
-  "https://openai.com/index/children-first-declaration": {
-    "title": "Supporting research on AI and children’s safety",
-    "sent_at": "2026-11-13T05:02:00.080184+00:00"
-  },
-  "https://openai.com/business/customer-stories/holidays-extras-codex": {
-    "title": "Holiday Extras is rethinking what it can build with Codex",
-    "sent_at": "2026-11-13T05:01:59.634480+00:00"
   }
 }
