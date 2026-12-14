@@ -1,4 +1,40 @@
 {
+  "https://www.threads.com/t/Dg6LiTfE3lf": {
+    "title": "@feelfree_ai: MIT CSAIL에서 토큰 사용량을 최대 19배까지 줄이면서 에이전트 성능을 끌어올리는 Activation Contexts 논문을 공개했습니다. 에이전트 설계에 ...",
+    "sent_at": "2026-12-14T12:25:54.208042+00:00"
+  },
+  "https://www.threads.com/t/Dg6dOZaEvqn": {
+    "title": "@feelfree_ai: 잠든 사이 남는 Claude Code와 Codex 한도를 써서 미뤄둔 아이디어를 자동 구현해 주는 Rust CLI 도구 sleepytoken이 일주일도 안 돼 깃허브 스타...",
+    "sent_at": "2026-12-14T12:25:53.786167+00:00"
+  },
+  "https://d2.naver.com/helloworld/3951194": {
+    "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+    "sent_at": "2026-12-14T12:25:41.333917+00:00"
+  },
+  "https://goddaehee.tistory.com/672": {
+    "title": "[AI 기초 6화] 세종대왕 맥북 거짓말? 챗GPT 할루시네이션(환각) 뜻과 줄이는 법",
+    "sent_at": "2026-12-14T12:25:34.365884+00:00"
+  },
+  "https://goddaehee.tistory.com/673": {
+    "title": "[AI 기초 7화] 금손인데 밥을 못 먹는다? AI 프롬프트 제약 조건 한 줄 공식",
+    "sent_at": "2026-12-14T12:25:33.965323+00:00"
+  },
+  "https://techcrunch.com/?p=3198161": {
+    "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+    "sent_at": "2026-12-14T12:25:27.300526+00:00"
+  },
+  "https://techcrunch.com/?p=3198284": {
+    "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "sent_at": "2026-12-14T12:25:26.896775+00:00"
+  },
+  "https://techcrunch.com/?p=3198302": {
+    "title": "Claude users’ biggest request is AI safety",
+    "sent_at": "2026-12-14T12:25:26.489540+00:00"
+  },
+  "https://techcrunch.com/?p=3198310": {
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "sent_at": "2026-12-14T12:25:26.079214+00:00"
+  },
   "https://www.threads.com/t/Dg3yaPOgjI_": {
     "title": "@feelfree_ai: 샤오미가 GPU 메모리 5GB만 추가해 700B 모델을 22개 레이어 더 깊게 만들고도, 271GB가 드는 기존 복사 방식과 대등한 성능을 낸 MiMiMo를 공개...",
     "sent_at": "2026-12-13T11:40:53.199402+00:00"
@@ -1962,41 +1998,5 @@
   "https://openai.com/business/customer-stories/shield": {
     "title": "Shield helps technicians hand off legacy portal work with OpenAI",
     "sent_at": "2026-11-14T04:55:01.111043+00:00"
-  },
-  "https://openai.com/index/introducing-chatgpt-wallet": {
-    "title": "Introducing ChatGPT Wallet",
-    "sent_at": "2026-11-14T04:55:00.591250+00:00"
-  },
-  "https://goddaehee.tistory.com/660": {
-    "title": "Gemini 4 Carbon 출시, Argon&middot;Hydrogen과 무엇이 다를까?",
-    "sent_at": "2026-11-14T04:54:58.039213+00:00"
-  },
-  "https://goddaehee.tistory.com/661": {
-    "title": "[AI 기초 4화] 토큰(Token)이란? - AI에게 글자 수를 물으면 왜 틀릴까?",
-    "sent_at": "2026-11-14T04:54:57.534585+00:00"
-  },
-  "https://techcrunch.com/?p=3188474": {
-    "title": "AI agent startup LangChain hits $3B valuation",
-    "sent_at": "2026-11-14T04:54:50.816113+00:00"
-  },
-  "https://techcrunch.com/?p=3188475": {
-    "title": "This young startup wants to power floating data centers with the ocean’s heat, and investors are already on board",
-    "sent_at": "2026-11-14T04:54:50.293717+00:00"
-  },
-  "https://techcrunch.com/?p=3188608": {
-    "title": "US government grounds all flights across the United States ‘due to extraordinary circumstances’",
-    "sent_at": "2026-11-14T04:54:49.782726+00:00"
-  },
-  "https://techcrunch.com/?p=3188596": {
-    "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-    "sent_at": "2026-11-14T04:54:49.271764+00:00"
-  },
-  "https://techcrunch.com/?p=3188482": {
-    "title": "Amazon’s new Kindle Colorsoft is a premium e-reader with a premium price",
-    "sent_at": "2026-11-14T04:54:48.187365+00:00"
-  },
-  "https://www.threads.com/t/DfpGG7SAcyh": {
-    "title": "@feelfree_ai: 엔비디아에서 SQL 에이전트가 데이터베이스 메타데이터를 완벽하게 이해할 수 있도록 돕는 오픈소스 라이브러리를 공개했습니다. 데이터베이스 스...",
-    "sent_at": "2026-11-13T05:02:23.235387+00:00"
   }
 }
