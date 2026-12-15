@@ -1,4 +1,140 @@
 {
+  "https://www.threads.com/t/Dg8nZo1EsCQ": {
+    "title": "@feelfree_ai: Meta가 AI 에이전트로 모든 입력에 대해 코드 안전성을 증명하는 연구와 보안 도구를 공개했습니다. Lean 증명 보조기 기반의 Leanified Hoare Lo...",
+    "sent_at": "2026-12-15T18:19:00.223893+00:00"
+  },
+  "https://www.threads.com/t/Dg-Wgc7kgpz": {
+    "title": "@feelfree_ai: 구글 딥마인드의 Gemma 4 31B를 기존 가중치 수정 없이 루프드 트랜스포머로 확장한 'Looped Gemma 4' 실험이 공개됐습니다. 중간 24개 레이어를 ...",
+    "sent_at": "2026-12-15T18:18:59.812197+00:00"
+  },
+  "https://toss.tech/article/nfs-open-close-timeout": {
+    "title": "같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기",
+    "sent_at": "2026-12-15T18:18:49.637985+00:00"
+  },
+  "https://toss.tech/article/securities-llm-gateway": {
+    "title": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
+    "sent_at": "2026-12-15T18:18:49.226424+00:00"
+  },
+  "https://d2.naver.com/helloworld/8385956": {
+    "title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
+    "sent_at": "2026-12-15T18:18:45.548468+00:00"
+  },
+  "d4661d793c1d115fbbeb9499b153ebad869686cc": {
+    "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+    "sent_at": "2026-12-15T18:18:42.487687+00:00"
+  },
+  "01M9KRMJE5AXC1NN572CAWY64K": {
+    "title": "Programmable Flow Protection is now generally available",
+    "sent_at": "2026-12-15T18:18:41.873014+00:00"
+  },
+  "01M9KZC2XCV7V0ACEXN93AHMQF": {
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "sent_at": "2026-12-15T18:18:41.467465+00:00"
+  },
+  "https://medium.com/p/09a835d6335a": {
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "sent_at": "2026-12-15T18:18:39.417959+00:00"
+  },
+  "https://medium.com/p/c8f6e4c505e7": {
+    "title": "Isolating, observing and controlling AI agents",
+    "sent_at": "2026-12-15T18:18:39.009129+00:00"
+  },
+  "https://huggingface.co/blog/phonon-small": {
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "sent_at": "2026-12-15T18:18:37.180143+00:00"
+  },
+  "https://huggingface.co/blog/diffusersjs": {
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "sent_at": "2026-12-15T18:18:36.775890+00:00"
+  },
+  "https://huggingface.co/blog/ibm-research/rad-tfm": {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "sent_at": "2026-12-15T18:18:36.371435+00:00"
+  },
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "sent_at": "2026-12-15T18:18:35.973443+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "sent_at": "2026-12-15T18:18:35.576296+00:00"
+  },
+  "https://blogs.nvidia.com/?p=100562": {
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "sent_at": "2026-12-15T18:18:30.626858+00:00"
+  },
+  "https://engineering.fb.com/?p=25277": {
+    "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "sent_at": "2026-12-15T18:18:29.987055+00:00"
+  },
+  "https://engineering.fb.com/?p=25265": {
+    "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+    "sent_at": "2026-12-15T18:18:29.580106+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": {
+    "title": "3 things we learned from 60 million AI interactions",
+    "sent_at": "2026-12-15T18:18:27.914877+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": {
+    "title": "How scientists really use AI, according to new data",
+    "sent_at": "2026-12-15T18:18:27.507811+00:00"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "sent_at": "2026-12-15T18:18:27.107105+00:00"
+  },
+  "https://openai.com/index/preserving-human-understanding": {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "sent_at": "2026-12-15T18:18:24.202706+00:00"
+  },
+  "https://openai.com/index/meet-skydive": {
+    "title": "Meet Skydive",
+    "sent_at": "2026-12-15T18:18:23.793575+00:00"
+  },
+  "https://openai.com/index/norad-tracks-santa-2026": {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "sent_at": "2026-12-15T18:18:23.385152+00:00"
+  },
+  "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "sent_at": "2026-12-15T18:18:22.979935+00:00"
+  },
+  "https://openai.com/index/enterprise-ai-in-2027": {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "sent_at": "2026-12-15T18:18:22.581628+00:00"
+  },
+  "https://goddaehee.tistory.com/674": {
+    "title": "GPT-6.3 Astra, 요금은 6.2와 같은데 OpenAI 벤치마크 9개 중 7개 1위?(더 예쁜데 2.5배 느렸다)",
+    "sent_at": "2026-12-15T18:18:16.853195+00:00"
+  },
+  "https://goddaehee.tistory.com/675": {
+    "title": "메타 뮤즈 국내 출시, 미국 무료 앱 1위 써 보니 11번가&middot;G마켓은 되고 쿠팡만 막혔다.",
+    "sent_at": "2026-12-15T18:18:16.443327+00:00"
+  },
+  "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": {
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "sent_at": "2026-12-15T18:18:10.115747+00:00"
+  },
+  "https://techcrunch.com/?p=3198784": {
+    "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+    "sent_at": "2026-12-15T18:18:09.490484+00:00"
+  },
+  "https://techcrunch.com/?p=3198785": {
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "sent_at": "2026-12-15T18:18:08.858373+00:00"
+  },
+  "https://techcrunch.com/?p=3198804": {
+    "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+    "sent_at": "2026-12-15T18:18:08.020259+00:00"
+  },
+  "https://techcrunch.com/?p=3198823": {
+    "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+    "sent_at": "2026-12-15T18:18:07.609277+00:00"
+  },
+  "https://techcrunch.com/?p=3198855": {
+    "title": "Tesla gets green light to sell its assisted driving software across the EU",
+    "sent_at": "2026-12-15T18:18:07.205178+00:00"
+  },
   "https://www.threads.com/t/Dg6LiTfE3lf": {
     "title": "@feelfree_ai: MIT CSAIL에서 토큰 사용량을 최대 19배까지 줄이면서 에이전트 성능을 끌어올리는 Activation Contexts 논문을 공개했습니다. 에이전트 설계에 ...",
     "sent_at": "2026-12-14T12:25:54.208042+00:00"
@@ -1862,141 +1998,5 @@
   "https://techcrunch.com/?p=3189173": {
     "title": "Apple reveals new Mac security controls as AI agents raise privacy risks",
     "sent_at": "2026-11-17T06:30:55.531892+00:00"
-  },
-  "https://techcrunch.com/?p=3189019": {
-    "title": "All the questions Nvidia should answer on Tuesday — but probably won’t",
-    "sent_at": "2026-11-17T06:30:55.165754+00:00"
-  },
-  "https://techcrunch.com/?p=3189270": {
-    "title": "Cyber giant Infoblox confirms security incident after hackers access ‘company information’",
-    "sent_at": "2026-11-17T06:30:54.790542+00:00"
-  },
-  "https://techcrunch.com/?p=3189297": {
-    "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-    "sent_at": "2026-11-17T06:30:54.427268+00:00"
-  },
-  "https://www.threads.com/t/Dfx8qYbASNB": {
-    "title": "@feelfree_ai: 스탠퍼드 대학교가 에이전트 프레임워크 없이 바닥부터 직접 구현ᄒ...",
-    "sent_at": "2026-11-16T04:44:52.357716+00:00"
-  },
-  "https://d2.naver.com/helloworld/1599966": {
-    "title": "흩어진 행동을 연결하다: 네이버 전 지면의 사용자 행동을 학습하는 추천 모델 개발기",
-    "sent_at": "2026-11-16T04:44:39.274160+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99955": {
-    "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-    "sent_at": "2026-11-16T04:44:35.044821+00:00"
-  },
-  "https://openai.com/index/our-new-blog-for-science": {
-    "title": "Our new blog for science",
-    "sent_at": "2026-11-16T04:44:33.990732+00:00"
-  },
-  "https://openai.com/index/step-toward-defining-the-standard-model": {
-    "title": "A step toward defining the Standard Model on a lattice",
-    "sent_at": "2026-11-16T04:44:33.583306+00:00"
-  },
-  "https://goddaehee.tistory.com/662": {
-    "title": "[AI 기초 5화] 한글이 영어보다 토큰을 더 쓰는 이유: weather는 1조각인데 '날씨'는 왜 2조각일까?",
-    "sent_at": "2026-11-16T04:44:31.159805+00:00"
-  },
-  "https://techcrunch.com/?p=3188811": {
-    "title": "Flaming Hydra’s new Kickstarter campaign rethinks e-book ownership and digital lending",
-    "sent_at": "2026-11-16T04:44:25.922051+00:00"
-  },
-  "https://techcrunch.com/?p=3188820": {
-    "title": "SNL gathers all the tech tycoons for a lesson in dating and spycraft",
-    "sent_at": "2026-11-16T04:44:25.518049+00:00"
-  },
-  "https://techcrunch.com/?p=3188757": {
-    "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-    "sent_at": "2026-11-16T04:44:25.105455+00:00"
-  },
-  "https://techcrunch.com/?p=3188782": {
-    "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-    "sent_at": "2026-11-16T04:44:24.696755+00:00"
-  },
-  "https://techcrunch.com/?p=3188803": {
-    "title": "Apple launches new app to study how people use AI for health",
-    "sent_at": "2026-11-16T04:44:24.283460+00:00"
-  },
-  "https://www.threads.com/t/Dfuc9YIkmlr": {
-    "title": "@feelfree_ai: Continuous Intelligence에서 기존 모델 대비 60배 이상 긴 컨텍스트 윈도우를 지ᄋ...",
-    "sent_at": "2026-11-15T04:48:05.492882+00:00"
-  },
-  "https://www.threads.com/t/DfvrVwnAXJs": {
-    "title": "@feelfree_ai: 메타에서 확률(Likelihood)만 좇는 LLM의 학습 방식이 진실을 찾는 데 ...",
-    "sent_at": "2026-11-15T04:48:04.978013+00:00"
-  },
-  "https://techcrunch.com/?p=3188732": {
-    "title": "Transportation secretary blames ‘routine’ equipment upgrade for grounding flights nationwide",
-    "sent_at": "2026-11-15T04:47:39.266946+00:00"
-  },
-  "https://techcrunch.com/?p=3188554": {
-    "title": "Got an iPhone Duo? These 9 settings make it easier to use",
-    "sent_at": "2026-11-15T04:47:38.756945+00:00"
-  },
-  "https://techcrunch.com/?p=3188739": {
-    "title": "Tesla opens Cybercab pre-orders ‘for personal use,’ with geo restrictions and a $299 monthly fee",
-    "sent_at": "2026-11-15T04:47:38.233704+00:00"
-  },
-  "https://techcrunch.com/?p=3188741": {
-    "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-    "sent_at": "2026-11-15T04:47:37.725972+00:00"
-  },
-  "https://techcrunch.com/?p=3188673": {
-    "title": "Where was Nvidia’s security team?",
-    "sent_at": "2026-11-15T04:47:37.196188+00:00"
-  },
-  "https://www.threads.com/t/Dfq-HczAW19": {
-    "title": "@feelfree_ai: 화웨이가 새롭게 공개한 4비트 양자화 기법 MACaQ는 동일한 15GB 용량ᄋ...",
-    "sent_at": "2026-11-14T04:55:32.483573+00:00"
-  },
-  "https://www.threads.com/t/Dfrea9Cgcy6": {
-    "title": "@feelfree_ai: 로컬 모델과 클라우드 LLM을 단 하나의 API로 묶어서 앱에 바로 심을 수 ...",
-    "sent_at": "2026-11-14T04:55:31.964203+00:00"
-  },
-  "https://www.threads.com/t/DfsmvHfk53a": {
-    "title": "@feelfree_ai: 기존 데이터 에이전트 벤치마크가 금방 한계에 부딪히자, 구글이 가ᄉ...",
-    "sent_at": "2026-11-14T04:55:31.443723+00:00"
-  },
-  "https://www.threads.com/t/DfsxlxoksYP": {
-    "title": "@feelfree_ai: 로컬 LLM 생태계의 표준으로 자리 잡은 오픈소스 추론 엔진 llama.cpp가 마...",
-    "sent_at": "2026-11-14T04:55:30.906170+00:00"
-  },
-  "01M7950HA1NFDM7V5HW3AMZ0SB": {
-    "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
-    "sent_at": "2026-11-14T04:55:12.353535+00:00"
-  },
-  "01M7B3YSRJB0B2GD4ZN00Q227F": {
-    "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-    "sent_at": "2026-11-14T04:55:11.828328+00:00"
-  },
-  "01M7B8MAKWAA44XACM7ZT7P4NN": {
-    "title": "Kitesurf is now open source",
-    "sent_at": "2026-11-14T04:55:11.306380+00:00"
-  },
-  "https://huggingface.co/blog/ggml-org/llama-cpp-v1": {
-    "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-    "sent_at": "2026-11-14T04:55:07.435639+00:00"
-  },
-  "https://huggingface.co/blog/allenai/xybench": {
-    "title": "XYBench: Helping with the problem behind the question",
-    "sent_at": "2026-11-14T04:55:06.927021+00:00"
-  },
-  "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place": {
-    "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-    "sent_at": "2026-11-14T04:55:06.409174+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99829": {
-    "title": "How AI Is Helping Care Teams Get Patients the Right Care, Sooner",
-    "sent_at": "2026-11-14T04:55:03.434957+00:00"
-  },
-  "https://engineering.fb.com/?p=25047": {
-    "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
-    "sent_at": "2026-11-14T04:55:02.656754+00:00"
-  },
-  "https://openai.com/business/customer-stories/shield": {
-    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-    "sent_at": "2026-11-14T04:55:01.111043+00:00"
   }
 }
