@@ -1,4 +1,64 @@
 {
+  "https://www.threads.com/t/Dg_cAhfjvUI": {
+    "title": "@feelfree_ai: 34개 LLM을 대상으로 한 4개 실험에서, 마음을 묻지 않는 중립적인 프롬프트에도 마음 귀인 구조가 내부 표상에서 자발적으로 나타났습니다. 인간...",
+    "sent_at": "2026-12-16T10:59:29.569690+00:00"
+  },
+  "https://www.threads.com/t/DhAAV0Tm9KR": {
+    "title": "@feelfree_ai: 토큰을 100만 개 넘게 써도 성능이 계속 오르는 'LOrE'가 공개됐습니다. 긴 추론은 새 방향을 찾기보다 하던 접근만 다듬는 데 계산이 몰린다고 ...",
+    "sent_at": "2026-12-16T10:59:29.135205+00:00"
+  },
+  "https://toss.tech/article/webrtc-video-verification": {
+    "title": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
+    "sent_at": "2026-12-16T10:59:19.924607+00:00"
+  },
+  "https://toss.tech/article/securities-ml-platform": {
+    "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
+    "sent_at": "2026-12-16T10:59:19.490345+00:00"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
+    "title": "A more helpful creative agent in Google Flow",
+    "sent_at": "2026-12-16T10:59:10.427209+00:00"
+  },
+  "https://openai.com/index/the-judgement-bubble": {
+    "title": "The judgement bubble",
+    "sent_at": "2026-12-16T10:59:09.683121+00:00"
+  },
+  "https://openai.com/index/dynamic-weird-machine-programming": {
+    "title": "Dynamic Weird Machine Programming",
+    "sent_at": "2026-12-16T10:59:08.775371+00:00"
+  },
+  "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "sent_at": "2026-12-16T10:59:08.343314+00:00"
+  },
+  "https://goddaehee.tistory.com/676": {
+    "title": "제미나이 에이전트 한국 무료 출시: 15개 동시 작업, 전화 한 통은 왜 안 될까?",
+    "sent_at": "2026-12-16T10:59:04.161147+00:00"
+  },
+  "https://goddaehee.tistory.com/677": {
+    "title": "클로드 듀엣, 매주 500달러 크레딧 준다길래 일 5개 맡겨 봤다. 얼마나 썼을까?",
+    "sent_at": "2026-12-16T10:59:03.731104+00:00"
+  },
+  "https://techcrunch.com/?p=3199338": {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "sent_at": "2026-12-16T10:58:57.293621+00:00"
+  },
+  "https://techcrunch.com/?p=3199373": {
+    "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+    "sent_at": "2026-12-16T10:58:56.867216+00:00"
+  },
+  "https://techcrunch.com/?p=3198989": {
+    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+    "sent_at": "2026-12-16T10:58:56.428433+00:00"
+  },
+  "https://techcrunch.com/?p=3198325": {
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "sent_at": "2026-12-16T10:58:56.005116+00:00"
+  },
+  "https://techcrunch.com/?p=3199455": {
+    "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+    "sent_at": "2026-12-16T10:58:55.580201+00:00"
+  },
   "https://www.threads.com/t/Dg8nZo1EsCQ": {
     "title": "@feelfree_ai: Meta가 AI 에이전트로 모든 입력에 대해 코드 안전성을 증명하는 연구와 보안 도구를 공개했습니다. Lean 증명 보조기 기반의 Leanified Hoare Lo...",
     "sent_at": "2026-12-15T18:19:00.223893+00:00"
@@ -1938,65 +1998,5 @@
   "https://huggingface.co/blog/openrouter": {
     "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
     "sent_at": "2026-11-17T06:31:19.808291+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99933": {
-    "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-    "sent_at": "2026-11-17T06:31:19.040276+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99969": {
-    "title": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-    "sent_at": "2026-11-17T06:31:18.655084+00:00"
-  },
-  "https://blogs.nvidia.com/?p=99949": {
-    "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-    "sent_at": "2026-11-17T06:31:18.289138+00:00"
-  },
-  "https://blogs.nvidia.com/?p=100011": {
-    "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-    "sent_at": "2026-11-17T06:31:17.920051+00:00"
-  },
-  "https://blogs.nvidia.com/?p=100038": {
-    "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-    "sent_at": "2026-11-17T06:31:17.498976+00:00"
-  },
-  "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/": {
-    "title": "New Ask Maps features to help with holiday travel and prep",
-    "sent_at": "2026-11-17T06:31:12.200802+00:00"
-  },
-  "https://openai.com/index/lvmh-media-division-partnership": {
-    "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-    "sent_at": "2026-11-17T06:31:11.500056+00:00"
-  },
-  "https://openai.com/business/customer-stories/revolut": {
-    "title": "How Revolut raises ambition without lowering the bar",
-    "sent_at": "2026-11-17T06:31:11.131013+00:00"
-  },
-  "https://openai.com/index/science-at-the-frontier": {
-    "title": "Science at the Frontier: How scientists use ChatGPT",
-    "sent_at": "2026-11-17T06:31:10.759570+00:00"
-  },
-  "https://openai.com/index/strengthening-online-child-safety": {
-    "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-    "sent_at": "2026-11-17T06:31:10.395714+00:00"
-  },
-  "https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
-    "title": "Broadening access to AI for scientists",
-    "sent_at": "2026-11-17T06:31:10.028860+00:00"
-  },
-  "https://goddaehee.tistory.com/663": {
-    "title": "실행형 AI부터 멀티 에이전트까지 - AI에게 질문하던 시대에서, 일을 맡기는 시대로(2026 AI 에이전트 비교)",
-    "sent_at": "2026-11-17T06:31:04.312505+00:00"
-  },
-  "https://goddaehee.tistory.com/664": {
-    "title": "[AI 기초 5.5화 특별편] 아버지가방에들어가신다, AI는 '방'으로 읽을까 '가방'으로 읽을까?",
-    "sent_at": "2026-11-17T06:31:03.947198+00:00"
-  },
-  "https://techcrunch.com/?p=3189115": {
-    "title": "California state AG sues OpenAI over rogue agent incidents",
-    "sent_at": "2026-11-17T06:30:55.902213+00:00"
-  },
-  "https://techcrunch.com/?p=3189173": {
-    "title": "Apple reveals new Mac security controls as AI agents raise privacy risks",
-    "sent_at": "2026-11-17T06:30:55.531892+00:00"
   }
 }
