@@ -1,4 +1,96 @@
 {
+  "https://www.threads.com/t/DhDr0YEIKXN": {
+    "title": "@feelfree_ai: Apple M4 Pro 에서 로컬 LLM 메모리 사용량을 2.7~2.9배 줄였다는 'DynaLM'이 공개됐습니다. 모델을 내려받은 뒤에는 인터넷 없이 쓸 수 있고, 프...",
+    "sent_at": "2026-12-18T03:56:11.539255+00:00"
+  },
+  "https://www.threads.com/t/DhECWv6Eps1": {
+    "title": "@feelfree_ai: 96GB M5 Ultra 맥 스튜디오에서 Qwen4-35B-A3B를 초당 282.7토큰까지 돌리는 'DankAttn'이 공개됐습니다. 투기적 디코딩을 켜면 기존보다 1.99배 ...",
+    "sent_at": "2026-12-18T03:56:11.163242+00:00"
+  },
+  "https://www.threads.com/t/DhEb0uAEdRl": {
+    "title": "@feelfree_ai: 고려대·중앙대·성균관대 연구진이 스마트폰 안에서 직접 앱을 조작하면서 평균 단계당 추론을 2.05초까지 줄인 BlinkAgent를 공개했습니다. Gal...",
+    "sent_at": "2026-12-18T03:56:10.778352+00:00"
+  },
+  "https://www.threads.com/t/DhEyVbDJS_q": {
+    "title": "@feelfree_ai: 마이크로소프트 리서치가 단일 에이전트에게 96시간을 주는 대신 16개 에이전트 팀에 6시간을 맡겨 대체로 더 나은 비용-성능을 보인 'Agensh 1.5...",
+    "sent_at": "2026-12-18T03:56:10.395777+00:00"
+  },
+  "https://toss.tech/article/paper-zero-1": {
+    "title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+    "sent_at": "2026-12-18T03:55:58.713530+00:00"
+  },
+  "https://engineering.atspotify.com/?p=237nFrtnxxwGVhert3vmha": {
+    "title": "Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM",
+    "sent_at": "2026-12-18T03:55:51.351831+00:00"
+  },
+  "https://huggingface.co/blog/smolswarm": {
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "sent_at": "2026-12-18T03:55:49.518229+00:00"
+  },
+  "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "sent_at": "2026-12-18T03:55:49.128061+00:00"
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "sent_at": "2026-12-18T03:55:48.761952+00:00"
+  },
+  "https://huggingface.co/blog/allenai/molmo3-vllm": {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "sent_at": "2026-12-18T03:55:48.377588+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "sent_at": "2026-12-18T03:55:48.007582+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
+    "title": "What artists taught us about creative tools in 2026",
+    "sent_at": "2026-12-18T03:55:42.625723+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": {
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "sent_at": "2026-12-18T03:55:42.252613+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "sent_at": "2026-12-18T03:55:41.887023+00:00"
+  },
+  "https://openai.com/business/customer-stories/perfectted": {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "sent_at": "2026-12-18T03:55:39.020915+00:00"
+  },
+  "https://openai.com/index/global-post-election-report": {
+    "title": "Global post-election report",
+    "sent_at": "2026-12-18T03:55:38.621369+00:00"
+  },
+  "https://goddaehee.tistory.com/679": {
+    "title": "[피클 3편] 피클 PC 버전 직접 써 보니: 내 맥은 못 만졌지만 노래는 만들었다, 그 노래 저작권은?",
+    "sent_at": "2026-12-18T03:55:36.188557+00:00"
+  },
+  "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": {
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "sent_at": "2026-12-18T03:55:29.636634+00:00"
+  },
+  "https://techcrunch.com/?p=3200723": {
+    "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+    "sent_at": "2026-12-18T03:55:29.019236+00:00"
+  },
+  "https://techcrunch.com/?p=3200768": {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "sent_at": "2026-12-18T03:55:28.644472+00:00"
+  },
+  "https://techcrunch.com/?p=3200742": {
+    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+    "sent_at": "2026-12-18T03:55:28.266159+00:00"
+  },
+  "https://techcrunch.com/?p=3200444": {
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "sent_at": "2026-12-18T03:55:27.891820+00:00"
+  },
+  "https://techcrunch.com/?p=3200852": {
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "sent_at": "2026-12-18T03:55:27.513352+00:00"
+  },
   "https://www.threads.com/t/DhAxuDdgstK": {
     "title": "@feelfree_ai: OCR과 청킹 없이 문서를 이미지 그대로 처리하는 'Non-OCR RAG' 실험이 금융 문서 벤치마크에서 Hit Rate@1 95%, Hit Rate@3 100%를 기록했습니다...",
     "sent_at": "2026-12-17T04:39:58.348091+00:00"
@@ -1906,97 +1998,5 @@
   "https://techcrunch.com/?p=3190290": {
     "title": "Elon Musk says ousting Jensen Huang is like ‘kicking Michael Jordan off your team’",
     "sent_at": "2026-11-19T05:54:00.393847+00:00"
-  },
-  "https://techcrunch.com/?p=3190239": {
-    "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’",
-    "sent_at": "2026-11-19T05:54:00.000865+00:00"
-  },
-  "https://techcrunch.com/?p=3189988": {
-    "title": "Elon Musk says: ‘I’m not MAGA’",
-    "sent_at": "2026-11-19T05:53:59.626642+00:00"
-  },
-  "https://techcrunch.com/?p=3190274": {
-    "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-    "sent_at": "2026-11-19T05:53:59.233489+00:00"
-  },
-  "https://www.threads.com/t/Df2GILpASTx": {
-    "title": "@feelfree_ai: 155M 크기의 초경량 모델 NanoI1-155M이 약 6분의 1 수준의 학습 토큰만으로 구글 Gemma-3-270M의 코딩과 수학 벤치마크 점수를 넘어섰습니다. 아...",
-    "sent_at": "2026-11-18T05:54:27.934053+00:00"
-  },
-  "https://www.threads.com/t/Df3MG16gbO4": {
-    "title": "@feelfree_ai: 구글이 AI 에이전트 하네스(Harness)의 지속적인 자기개선 성능을 10번 중 9번 끌어올리는 'Self-Improvement Memory(SIM)' 논문을 공개했습니다....",
-    "sent_at": "2026-11-18T05:54:27.576093+00:00"
-  },
-  "https://www.threads.com/t/Df3w3qBAalj": {
-    "title": "@feelfree_ai: 아마존이 1,000개 이상의 AI 에이전트로 GPU 커널을 처음부터 직접 작성해 NVIDIA B200 벤치마크 1위와 기존 대비 4.4배 빠른 속도를 기록했습니...",
-    "sent_at": "2026-11-18T05:54:27.208922+00:00"
-  },
-  "https://toss.tech/article/targeting-model-automation": {
-    "title": "판단에만 집중하세요: 토스 타겟팅 모델 개발 자동화",
-    "sent_at": "2026-11-18T05:54:15.260099+00:00"
-  },
-  "https://toss.tech/article/new20-timeline-hub": {
-    "title": "지표 뒤에 숨은 맥락을 한눈에: New20 Timeline Hub 만들기",
-    "sent_at": "2026-11-18T05:54:14.912236+00:00"
-  },
-  "https://d2.naver.com/helloworld/8055238": {
-    "title": "컨테이너처럼 쓰고, VM처럼 격리하기 1편 - 컨테이너와 VM의 차이, Kata Containers의 Pod 실행 구조",
-    "sent_at": "2026-11-18T05:54:10.208453+00:00"
-  },
-  "https://d2.naver.com/helloworld/1376800": {
-    "title": "컨테이너처럼 쓰고, VM처럼 격리하기 2편 - GPU 패스스루 계층과 GPU 8장 VM의 부팅·메모리 구성",
-    "sent_at": "2026-11-18T05:54:09.861732+00:00"
-  },
-  "https://d2.naver.com/helloworld/6180316": {
-    "title": "컨테이너처럼 쓰고, VM처럼 격리하기 3편 - Fabric Manager 파티션과 DRA를 이용한 GPU 할당",
-    "sent_at": "2026-11-18T05:54:09.516434+00:00"
-  },
-  "https://d2.naver.com/helloworld/5896967": {
-    "title": "컨테이너처럼 쓰고, VM처럼 격리하기 4편 - IB 네트워크와 로컬 NVMe, vCPU 배치, 베어메탈 대비 성능",
-    "sent_at": "2026-11-18T05:54:09.173072+00:00"
-  },
-  "8792b36d1af1b35d715874ec8395260652442a9e": {
-    "title": "Four Continents, Four New AWS Heroes: Closing Out 2026",
-    "sent_at": "2026-11-18T05:54:03.141354+00:00"
-  },
-  "01M7NJA4ESQ31MDVBT2RBP1ZHX": {
-    "title": "Quad9’s withdrawal from France: A canary in the coal mine",
-    "sent_at": "2026-11-18T05:54:02.604555+00:00"
-  },
-  "https://engineering.atspotify.com/?p=3PqIQGV6v5xB9DK6ql80CA": {
-    "title": "AI Changed How Spotify Builds. What We Learned (and Fixed) About Quality at Higher Velocity",
-    "sent_at": "2026-11-18T05:54:02.038555+00:00"
-  },
-  "https://medium.com/p/e244944cdc38": {
-    "title": "Engineering AI Discover",
-    "sent_at": "2026-11-18T05:54:01.483288+00:00"
-  },
-  "https://blogs.nvidia.com/?p=100058": {
-    "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
-    "sent_at": "2026-11-18T05:54:00.712973+00:00"
-  },
-  "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/": {
-    "title": "Put Gemini to work for you",
-    "sent_at": "2026-11-18T05:53:59.935246+00:00"
-  },
-  "https://openai.com/index/introducing-openai-for-chile": {
-    "title": "Introducing OpenAI for Chile",
-    "sent_at": "2026-11-18T05:53:59.398719+00:00"
-  },
-  "https://openai.com/index/astra-law-6-2": {
-    "title": "Astra for Law leads in legal intelligence",
-    "sent_at": "2026-11-18T05:53:59.054553+00:00"
-  },
-  "https://openai.com/index/introducing-chatgpt-for-sales": {
-    "title": "Introducing ChatGPT for Sales",
-    "sent_at": "2026-11-18T05:53:58.708391+00:00"
-  },
-  "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": {
-    "title": "Strengthening NATO and allied cyber defenses with AI",
-    "sent_at": "2026-11-18T05:53:58.364252+00:00"
-  },
-  "https://openai.com/index/introducing-gpt-6-2-astra-sol": {
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "sent_at": "2026-11-18T05:53:58.014090+00:00"
   }
 }
