@@ -1,4 +1,68 @@
 {
+  "https://toss.tech/article/paper-zero-2": {
+    "title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
+    "sent_at": "2026-12-19T03:54:00.625338+00:00"
+  },
+  "01MA505FZ1S49TWEDH20JJ4TQK": {
+    "title": "Observing BGP during an RPKI outage",
+    "sent_at": "2026-12-19T03:53:53.465830+00:00"
+  },
+  "https://huggingface.co/blog/qwen4-harness-adapters": {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "sent_at": "2026-12-19T03:53:51.680827+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "sent_at": "2026-12-19T03:53:51.317488+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "sent_at": "2026-12-19T03:53:49.384713+00:00"
+  },
+  "https://openai.com/business/customer-stories/qodo": {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "sent_at": "2026-12-19T03:53:48.780823+00:00"
+  },
+  "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "sent_at": "2026-12-19T03:53:48.424232+00:00"
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2": {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "sent_at": "2026-12-19T03:53:48.054423+00:00"
+  },
+  "https://openai.com/index/how-we-built-intelligent-ui": {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "sent_at": "2026-12-19T03:53:47.158175+00:00"
+  },
+  "https://openai.com/index/human-oversight-of-ai-research": {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "sent_at": "2026-12-19T03:53:46.792405+00:00"
+  },
+  "https://github.blog/adding-custom-codeql-queries-to-code-scanning": {
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "sent_at": "2026-12-19T03:51:24.894289+00:00"
+  },
+  "https://techcrunch.com/?p=3201173": {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "sent_at": "2026-12-19T03:51:24.327232+00:00"
+  },
+  "https://techcrunch.com/?p=3201216": {
+    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+    "sent_at": "2026-12-19T03:51:23.960631+00:00"
+  },
+  "https://techcrunch.com/?p=3201166": {
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "sent_at": "2026-12-19T03:51:23.581235+00:00"
+  },
+  "https://techcrunch.com/?p=3201628": {
+    "title": "What Colossal didn’t say about its dire wolves",
+    "sent_at": "2026-12-19T03:51:23.226370+00:00"
+  },
+  "https://techcrunch.com/?p=3199956": {
+    "title": "Cybersecurity leaders are not alright",
+    "sent_at": "2026-12-19T03:51:22.866735+00:00"
+  },
   "https://www.threads.com/t/DhDr0YEIKXN": {
     "title": "@feelfree_ai: Apple M4 Pro 에서 로컬 LLM 메모리 사용량을 2.7~2.9배 줄였다는 'DynaLM'이 공개됐습니다. 모델을 내려받은 뒤에는 인터넷 없이 쓸 수 있고, 프...",
     "sent_at": "2026-12-18T03:56:11.539255+00:00"
@@ -1934,69 +1998,5 @@
   "https://huggingface.co/blog/rumble-2-flash": {
     "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
     "sent_at": "2026-11-19T05:54:24.038417+00:00"
-  },
-  "https://huggingface.co/blog/moe-expert-streaming": {
-    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-    "sent_at": "2026-11-19T05:54:23.672662+00:00"
-  },
-  "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse": {
-    "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-    "sent_at": "2026-11-19T05:54:23.307729+00:00"
-  },
-  "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time": {
-    "title": "Why your fine-tuning job takes longer than the FLOPs say",
-    "sent_at": "2026-11-19T05:54:22.946677+00:00"
-  },
-  "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": {
-    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-    "sent_at": "2026-11-19T05:54:22.584802+00:00"
-  },
-  "https://blogs.nvidia.com/?p=100079": {
-    "title": "NVIDIA RTX Spark Compact Desktops Out Now",
-    "sent_at": "2026-11-19T05:54:17.542354+00:00"
-  },
-  "https://engineering.fb.com/?p=25067": {
-    "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
-    "sent_at": "2026-11-19T05:54:16.766265+00:00"
-  },
-  "https://engineering.fb.com/?p=25068": {
-    "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-    "sent_at": "2026-11-19T05:54:16.396068+00:00"
-  },
-  "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/": {
-    "title": "The Gemini app is now available on lower-memory Android devices.",
-    "sent_at": "2026-11-19T05:54:14.681730+00:00"
-  },
-  "https://openai.com/index/managing-frontier-ai-risk": {
-    "title": "Managing frontier AI risk: From training to deployment",
-    "sent_at": "2026-11-19T05:54:13.940570+00:00"
-  },
-  "https://openai.com/index/inside-the-codex-sandbox": {
-    "title": "Inside the Codex sandbox",
-    "sent_at": "2026-11-19T05:54:13.569898+00:00"
-  },
-  "https://openai.com/business/customer-stories/sumitomo-life": {
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "sent_at": "2026-11-19T05:54:13.209409+00:00"
-  },
-  "https://openai.com/index/research-acceleration-jagged-frontier": {
-    "title": "Research acceleration: The jagged frontier",
-    "sent_at": "2026-11-19T05:54:12.846553+00:00"
-  },
-  "https://openai.com/index/the-silent-consensus": {
-    "title": "The Silent Consensus",
-    "sent_at": "2026-11-19T05:54:12.489090+00:00"
-  },
-  "https://goddaehee.tistory.com/666": {
-    "title": "GPT-6.2 아스트라&middot;솔 반응이 극과 극으로 갈린 3가지 이유 &mdash; 공식 문서&middot;벤치마크&middot;커뮤니티 총정리",
-    "sent_at": "2026-11-19T05:54:06.938543+00:00"
-  },
-  "https://techcrunch.com/?p=3190266": {
-    "title": "Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit",
-    "sent_at": "2026-11-19T05:54:00.871086+00:00"
-  },
-  "https://techcrunch.com/?p=3190290": {
-    "title": "Elon Musk says ousting Jensen Huang is like ‘kicking Michael Jordan off your team’",
-    "sent_at": "2026-11-19T05:54:00.393847+00:00"
   }
 }
