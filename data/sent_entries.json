@@ -1,4 +1,28 @@
 {
+  "https://medium.com/p/8626c8d802f4": {
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "sent_at": "2026-12-20T03:39:20.852180+00:00"
+  },
+  "https://techcrunch.com/?p=3201220": {
+    "title": "The best gadgets to make traveling easier this holiday season",
+    "sent_at": "2026-12-20T03:39:13.391659+00:00"
+  },
+  "https://techcrunch.com/?p=3199470": {
+    "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+    "sent_at": "2026-12-20T03:39:12.958492+00:00"
+  },
+  "https://techcrunch.com/?p=3201736": {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "sent_at": "2026-12-20T03:39:12.527386+00:00"
+  },
+  "https://techcrunch.com/?p=3201744": {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "sent_at": "2026-12-20T03:39:12.119985+00:00"
+  },
+  "https://techcrunch.com/?p=3201753": {
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "sent_at": "2026-12-20T03:39:11.702904+00:00"
+  },
   "https://toss.tech/article/paper-zero-2": {
     "title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
     "sent_at": "2026-12-19T03:54:00.625338+00:00"
@@ -1974,29 +1998,5 @@
   "https://www.threads.com/t/Df5124JAQtw": {
     "title": "@feelfree_ai: 에이전트 실행 구조(하네스)를 통째로 다시 짜는 대신 모듈 하나씩 검증하며 스스로 고치게 했더니 토큰은 10분의 1로 줄이고 코딩 성능은 40%까...",
     "sent_at": "2026-11-19T05:54:46.276107+00:00"
-  },
-  "https://d2.naver.com/helloworld/2957037": {
-    "title": "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
-    "sent_at": "2026-11-19T05:54:31.970056+00:00"
-  },
-  "https://d2.naver.com/helloworld/2622882": {
-    "title": "부족한 건 모델이 아니라 팀 문서였다: 팀 공유 지식층 Third Brain 구축기",
-    "sent_at": "2026-11-19T05:54:31.605326+00:00"
-  },
-  "30ec3c38ceea489c2a4f7184696062c55b87e28d": {
-    "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
-    "sent_at": "2026-11-19T05:54:27.400876+00:00"
-  },
-  "01M7QERD06VJ8ESJENBCYJESX5": {
-    "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-    "sent_at": "2026-11-19T05:54:26.710281+00:00"
-  },
-  "01M7R89D5X67THE8N5T2YSWARZ": {
-    "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
-    "sent_at": "2026-11-19T05:54:26.345537+00:00"
-  },
-  "https://huggingface.co/blog/rumble-2-flash": {
-    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-    "sent_at": "2026-11-19T05:54:24.038417+00:00"
   }
 }
