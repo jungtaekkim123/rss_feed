@@ -1,4 +1,40 @@
 {
+  "https://www.threads.com/t/DhLMkiNlLtq": {
+    "title": "@feelfree_ai: 'PTE-tuning'이 Qwen3-8B 가중치를 0바이트도 바꾸지 않은 채, LoRA보다 113배 이상 작은 18.02KiB 어댑터로 정확 일치 95.8%를 기록했습니다. 학...",
+    "sent_at": "2026-12-21T03:59:33.403204+00:00"
+  },
+  "https://www.threads.com/t/DhLjg_KGYRK": {
+    "title": "@feelfree_ai: 'Cardea'는 로봇이 상태마다 상상된 미래에 얼마나 기댈지를 학습해 RoboTwin 2.0의 어려운 과제 7개 성공률을 63.8%까지 끌어올렸습니다. 항상 ...",
+    "sent_at": "2026-12-21T03:59:32.966997+00:00"
+  },
+  "https://www.threads.com/t/DhL5D9HmX7q": {
+    "title": "@feelfree_ai: 정책 신경망 없이 VLM 기반 코딩 에이전트가 작성한 코드만으로 정교한 잡기부터 휴머노이드 동작 추적까지 5개 과제 모두에서 유망한 성능을 보...",
+    "sent_at": "2026-12-21T03:59:32.523453+00:00"
+  },
+  "https://www.threads.com/t/DhMPQq7GXSc": {
+    "title": "@feelfree_ai: 약 10만 파라미터짜리 작은 헤드 'JoDD'를 붙였더니, 확산 언어모델의 처리량이 1.9배로 뛰었습니다. 백본은 그대로 둔 채 디노이징 단계는 절반...",
+    "sent_at": "2026-12-21T03:59:32.090962+00:00"
+  },
+  "https://techcrunch.com/?p=3201781": {
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "sent_at": "2026-12-21T03:56:56.845761+00:00"
+  },
+  "https://techcrunch.com/?p=3196608": {
+    "title": "The underrated pleasures of an internet radio",
+    "sent_at": "2026-12-21T03:56:56.412509+00:00"
+  },
+  "https://techcrunch.com/?p=3201807": {
+    "title": "US Senate passes new chip export controls",
+    "sent_at": "2026-12-21T03:56:55.371753+00:00"
+  },
+  "https://techcrunch.com/?p=3201818": {
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "sent_at": "2026-12-21T03:56:54.942864+00:00"
+  },
+  "https://techcrunch.com/?p=3201732": {
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "sent_at": "2026-12-21T03:56:54.513364+00:00"
+  },
   "https://medium.com/p/8626c8d802f4": {
     "title": "Generative Recommendation at Netflix with Semantic IDs",
     "sent_at": "2026-12-20T03:39:20.852180+00:00"
@@ -1962,41 +1998,5 @@
   "https://goddaehee.tistory.com/667": {
     "title": "Gemini 4 네온(Neon) 벤치마크&middot;가격&middot;단점 정리 - Gemini 4 네온&middot;카본&middot;하이드로젠 차이",
     "sent_at": "2026-11-20T05:42:26.585086+00:00"
-  },
-  "https://github.blog/?p=100161": {
-    "title": "The best things in open source are built together",
-    "sent_at": "2026-11-20T05:42:20.781025+00:00"
-  },
-  "https://techcrunch.com/?p=3190548": {
-    "title": "Want to see your live AI usage on your Mac’s icons? This clever new app lets you",
-    "sent_at": "2026-11-20T05:42:20.022022+00:00"
-  },
-  "https://techcrunch.com/?p=3190464": {
-    "title": "Elon Musk says SpaceX has a plan to eliminate cell phone dead zones",
-    "sent_at": "2026-11-20T05:42:19.529221+00:00"
-  },
-  "https://techcrunch.com/?p=3190675": {
-    "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-    "sent_at": "2026-11-20T05:42:19.112804+00:00"
-  },
-  "https://techcrunch.com/?p=3190498": {
-    "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-    "sent_at": "2026-11-20T05:42:18.679885+00:00"
-  },
-  "https://techcrunch.com/?p=3190713": {
-    "title": "Apple may be developing its own AI agent that runs your Mac",
-    "sent_at": "2026-11-20T05:42:18.269903+00:00"
-  },
-  "https://www.threads.com/t/Df4X-wegcPE": {
-    "title": "@feelfree_ai: 기존 가중치를 수정하지 않고 전체의 0.05% 미만만 삭제해도 풀 파인튜닝과 맞먹는 성능을 내는 'Deletion Tuning' 논문이 나왔습니다. 학습 과정...",
-    "sent_at": "2026-11-19T05:54:47.016390+00:00"
-  },
-  "https://www.threads.com/t/Df4qq8VAaM4": {
-    "title": "@feelfree_ai: 해킹 그룹 'The Gentlemen'이 엔비디아(NVIDIA)를 해킹했다고 주장했습니다. 보안 위협 인텔리전스 플랫폼 Hackmanac에 따르면 구체적인 유출 데...",
-    "sent_at": "2026-11-19T05:54:46.647666+00:00"
-  },
-  "https://www.threads.com/t/Df5124JAQtw": {
-    "title": "@feelfree_ai: 에이전트 실행 구조(하네스)를 통째로 다시 짜는 대신 모듈 하나씩 검증하며 스스로 고치게 했더니 토큰은 10분의 1로 줄이고 코딩 성능은 40%까...",
-    "sent_at": "2026-11-19T05:54:46.276107+00:00"
   }
 }
