@@ -1,4 +1,100 @@
 {
+  "https://www.threads.com/t/DhNpyMIlARc": {
+    "title": "@feelfree_ai: CMU와 NVIDIA 연구진이 실제 실험을 돌리지 않고 논문만 공부시켜도 27B 모델의 연구 제안 실력이 좋아졌다는 결과를 내놨습니다. PESTO로 논문 ...",
+    "sent_at": "2026-12-22T05:32:59.859817+00:00"
+  },
+  "https://www.threads.com/t/DhOeN8WEheR": {
+    "title": "@feelfree_ai: Liquid AI가 'DFlash2'로 Galaxy S26 Ultra에서 LFM3-1.7B 속도를 초당 40토큰에서 178토큰으로 4.5배 끌어올렸습니다. 결과 분포는 그대로 두고 ...",
+    "sent_at": "2026-12-22T05:32:59.493269+00:00"
+  },
+  "https://toss.tech/article/dw-pipeline-automation": {
+    "title": "사람 손을 덜 타는 데이터 파이프라인",
+    "sent_at": "2026-12-22T05:32:49.858165+00:00"
+  },
+  "https://toss.tech/article/paper-zero-3": {
+    "title": "페이퍼 제로 #3: 팩스로 온 서류도 종이 없이, 받는 순간부터 화면에서 처리까지",
+    "sent_at": "2026-12-22T05:32:49.496825+00:00"
+  },
+  "01MA5RQ1RCT3KFPADDZKRF1CH2": {
+    "title": "Introducing global rate limiting",
+    "sent_at": "2026-12-22T05:32:41.141448+00:00"
+  },
+  "https://medium.com/p/68e747e53371": {
+    "title": "Building a Real-Time Ads Entity Graph",
+    "sent_at": "2026-12-22T05:32:40.309467+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "sent_at": "2026-12-22T05:32:39.630889+00:00"
+  },
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "sent_at": "2026-12-22T05:32:39.262311+00:00"
+  },
+  "https://engineering.fb.com/?p=25392": {
+    "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "sent_at": "2026-12-22T05:32:37.418076+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "sent_at": "2026-12-22T05:32:36.817329+00:00"
+  },
+  "https://openai.com/index/introducing-gpt-6-2-cyber": {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "sent_at": "2026-12-22T05:32:36.117090+00:00"
+  },
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "sent_at": "2026-12-22T05:32:35.738804+00:00"
+  },
+  "https://openai.com/index/next-generation-game-development": {
+    "title": "The next generation of game development",
+    "sent_at": "2026-12-22T05:32:35.374359+00:00"
+  },
+  "https://openai.com/index/gpt-ada-physics": {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "sent_at": "2026-12-22T05:32:35.010244+00:00"
+  },
+  "https://openai.com/index/voyager": {
+    "title": "Introducing OpenAI Voyager",
+    "sent_at": "2026-12-22T05:32:34.619995+00:00"
+  },
+  "https://goddaehee.tistory.com/680": {
+    "title": "모두의 AI 일주일 써 본 반응: 하루 203만 명이 열었는데 물어본 건 63만 명, 지금도 세차장 문제 틀릴까?",
+    "sent_at": "2026-12-22T05:32:29.265842+00:00"
+  },
+  "https://goddaehee.tistory.com/681": {
+    "title": "구글의 새 음성 모델 '제미나이 라이브 1'과 '제미나이 라이브 듀플렉스 1' 발표",
+    "sent_at": "2026-12-22T05:32:28.868350+00:00"
+  },
+  "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day": {
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "sent_at": "2026-12-22T05:32:22.122682+00:00"
+  },
+  "https://github.blog/highlights-from-git-2-98": {
+    "title": "Highlights from Git 2.98",
+    "sent_at": "2026-12-22T05:32:21.758466+00:00"
+  },
+  "https://techcrunch.com/?p=3202173": {
+    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+    "sent_at": "2026-12-22T05:32:20.086841+00:00"
+  },
+  "https://techcrunch.com/?p=3202086": {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "sent_at": "2026-12-22T05:32:19.695309+00:00"
+  },
+  "https://techcrunch.com/?p=3202115": {
+    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+    "sent_at": "2026-12-22T05:32:19.333200+00:00"
+  },
+  "https://techcrunch.com/?p=3201595": {
+    "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+    "sent_at": "2026-12-22T05:32:18.931977+00:00"
+  },
+  "https://techcrunch.com/?p=3201977": {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "sent_at": "2026-12-22T05:32:18.565575+00:00"
+  },
   "https://www.threads.com/t/DhLMkiNlLtq": {
     "title": "@feelfree_ai: 'PTE-tuning'이 Qwen3-8B 가중치를 0바이트도 바꾸지 않은 채, LoRA보다 113배 이상 작은 18.02KiB 어댑터로 정확 일치 95.8%를 기록했습니다. 학...",
     "sent_at": "2026-12-21T03:59:33.403204+00:00"
@@ -1902,101 +1998,5 @@
   "https://huggingface.co/blog/harness-adapters-at-scale": {
     "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
     "sent_at": "2026-11-21T05:37:33.909999+00:00"
-  },
-  "https://huggingface.co/blog/inkling2mini": {
-    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-    "sent_at": "2026-11-21T05:37:33.471384+00:00"
-  },
-  "https://openai.com/index/introducing-medchembench": {
-    "title": "Can AI help scientists identify promising drug candidates?",
-    "sent_at": "2026-11-21T05:37:30.707881+00:00"
-  },
-  "https://openai.com/business/customer-stories/hebbia": {
-    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-    "sent_at": "2026-11-21T05:37:30.266213+00:00"
-  },
-  "https://openai.com/index/combatting-adversarial-distillation": {
-    "title": "Combatting adversarial distillation",
-    "sent_at": "2026-11-21T05:37:29.827069+00:00"
-  },
-  "https://techcrunch.com/?p=3190826": {
-    "title": "Super-hot rock geothermal could end data center energy woes",
-    "sent_at": "2026-11-21T05:37:21.175460+00:00"
-  },
-  "https://techcrunch.com/?p=3190908": {
-    "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-    "sent_at": "2026-11-21T05:37:20.709740+00:00"
-  },
-  "https://techcrunch.com/?p=3190943": {
-    "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-    "sent_at": "2026-11-21T05:37:20.235815+00:00"
-  },
-  "https://techcrunch.com/?p=3190935": {
-    "title": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-    "sent_at": "2026-11-21T05:37:19.766166+00:00"
-  },
-  "https://techcrunch.com/?p=3190989": {
-    "title": "Startup sues Apple in India over tap-to-share contacts feature",
-    "sent_at": "2026-11-21T05:37:19.287782+00:00"
-  },
-  "https://www.threads.com/t/Df7JKzgAclJ": {
-    "title": "@feelfree_ai: GitHub Security Lab이 AI 보안 감사 리포트의 수정률(Fix ratio)을 95%까지 끌어올린 비결을 공개했습니다. AI로 취약점을 무작정 많이 찾아 노...",
-    "sent_at": "2026-11-20T05:42:58.588530+00:00"
-  },
-  "https://www.threads.com/t/Df8TqoWAccb": {
-    "title": "@feelfree_ai: 구글이 에이전트가 스스로 프롬프트와 툴 규칙을 고치면서도 기존 성능을 망가뜨리지 않는 GUARD 논문을 공개했는데, 토큰은 54.5% 덜 쓰면서 정...",
-    "sent_at": "2026-11-20T05:42:58.110967+00:00"
-  },
-  "01M7R5N9JG35DGY66ZG3E9RXSW": {
-    "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-    "sent_at": "2026-11-20T05:42:43.489863+00:00"
-  },
-  "01M7V6MST3Z48AB8DBH1WGS8EX": {
-    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-    "sent_at": "2026-11-20T05:42:43.024165+00:00"
-  },
-  "https://engineering.atspotify.com/?p=VsQexL3R0aKDShvONdB5w": {
-    "title": "When Can You Ship on Offline Evals Alone?",
-    "sent_at": "2026-11-20T05:42:41.190739+00:00"
-  },
-  "https://blogs.nvidia.com/?p=100100": {
-    "title": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
-    "sent_at": "2026-11-20T05:42:39.144701+00:00"
-  },
-  "https://blogs.nvidia.com/?p=100047": {
-    "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-    "sent_at": "2026-11-20T05:42:38.727051+00:00"
-  },
-  "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/": {
-    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-    "sent_at": "2026-11-20T05:42:36.397333+00:00"
-  },
-  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/": {
-    "title": "Introducing Tool Retrieval in the Gemini API",
-    "sent_at": "2026-11-20T05:42:35.916943+00:00"
-  },
-  "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
-    "title": "Get started with Daybreak Blue",
-    "sent_at": "2026-11-20T05:42:34.070242+00:00"
-  },
-  "https://openai.com/business/learn/codex-security-plugin-demo": {
-    "title": "Explore the Codex Security Plugin",
-    "sent_at": "2026-11-20T05:42:33.656653+00:00"
-  },
-  "https://openai.com/business/learn/pr-scans-demo": {
-    "title": "See PR scans in action",
-    "sent_at": "2026-11-20T05:42:33.237600+00:00"
-  },
-  "https://openai.com/business/learn/deploying-daybreak-red": {
-    "title": "Deploying Daybreak Red",
-    "sent_at": "2026-11-20T05:42:32.799058+00:00"
-  },
-  "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
-    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-    "sent_at": "2026-11-20T05:42:32.385659+00:00"
-  },
-  "https://goddaehee.tistory.com/667": {
-    "title": "Gemini 4 네온(Neon) 벤치마크&middot;가격&middot;단점 정리 - Gemini 4 네온&middot;카본&middot;하이드로젠 차이",
-    "sent_at": "2026-11-20T05:42:26.585086+00:00"
   }
 }
