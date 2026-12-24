@@ -1,4 +1,56 @@
 {
+  "https://www.threads.com/t/DhR7Fa-kqSP": {
+    "title": "@feelfree_ai: 『핸즈온 LLM』 공동 저자인 딥마인드의 Maarten Grootendorst가 30개 이상의 도해로 정리한 'Looped Transformers 비주얼 가이드'를 공개했습니...",
+    "sent_at": "2026-12-24T04:52:58.898148+00:00"
+  },
+  "https://www.threads.com/t/DhUL4SyAWsP": {
+    "title": "@feelfree_ai: 구글 EmbeddingGemma 2보다 7배 작으면서 텍스트·음성 성능은 95% 이상 유지하고 벡터까지 호환되는 멀티모달 임베딩 모델 OmniDeBERTa-100M이 ...",
+    "sent_at": "2026-12-24T04:52:58.513778+00:00"
+  },
+  "https://toss.tech/article/paper-zero-5": {
+    "title": "페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법",
+    "sent_at": "2026-12-24T04:52:47.605627+00:00"
+  },
+  "https://toss.tech/article/data-platform-kubernetes": {
+    "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
+    "sent_at": "2026-12-24T04:52:47.208159+00:00"
+  },
+  "https://d2.naver.com/news/8635019": {
+    "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
+    "sent_at": "2026-12-24T04:52:42.668664+00:00"
+  },
+  "01MAJ6J2FRJKHAMR2R7EGAATC3": {
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "sent_at": "2026-12-24T04:52:38.708535+00:00"
+  },
+  "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+    "title": "A Sonnet for Another Machine",
+    "sent_at": "2026-12-24T04:52:36.642667+00:00"
+  },
+  "https://openai.com/index/animating-worlds": {
+    "title": "Animating worlds",
+    "sent_at": "2026-12-24T04:52:36.266943+00:00"
+  },
+  "https://techcrunch.com/?p=3203042": {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "sent_at": "2026-12-24T04:52:27.285443+00:00"
+  },
+  "https://techcrunch.com/?p=3203112": {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "sent_at": "2026-12-24T04:52:26.912812+00:00"
+  },
+  "https://techcrunch.com/?p=3203045": {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "sent_at": "2026-12-24T04:52:26.482529+00:00"
+  },
+  "https://techcrunch.com/?p=3203183": {
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "sent_at": "2026-12-24T04:52:26.105102+00:00"
+  },
+  "https://techcrunch.com/?p=3203388": {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "sent_at": "2026-12-24T04:52:25.694539+00:00"
+  },
   "https://www.threads.com/t/DhPkegjm8pc": {
     "title": "@feelfree_ai: 연세대 연구진이 Galaxy S25에서 게임과 LLM을 함께 돌려도 프레임레이트를 단독 실행 수준의 95.6% 이상으로 유지하는 'ARGUS'를 선보였습니다. ...",
     "sent_at": "2026-12-23T04:47:23.974611+00:00"
@@ -1946,57 +1998,5 @@
   "https://openai.com/index/introducing-shirudo": {
     "title": "OpenAI and Cisco introduce Shirudo",
     "sent_at": "2026-11-24T08:22:28.526449+00:00"
-  },
-  "https://techcrunch.com/?p=3191574": {
-    "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-    "sent_at": "2026-11-24T08:22:18.265180+00:00"
-  },
-  "https://techcrunch.com/?p=3191575": {
-    "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-    "sent_at": "2026-11-24T08:22:17.891750+00:00"
-  },
-  "https://techcrunch.com/?p=3191460": {
-    "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-    "sent_at": "2026-11-24T08:22:17.541779+00:00"
-  },
-  "https://techcrunch.com/?p=3191583": {
-    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-    "sent_at": "2026-11-24T08:22:17.193484+00:00"
-  },
-  "https://techcrunch.com/?p=3191620": {
-    "title": "Figma employee sues, alleging company forced her to confront harassers",
-    "sent_at": "2026-11-24T08:22:16.814312+00:00"
-  },
-  "https://www.threads.com/t/DgCIpy-gS_5": {
-    "title": "@feelfree_ai: 동일한 7B 모델과 같은 GPU 환경에서 LLM 추론 비용을 19달러에서 0.16다...",
-    "sent_at": "2026-11-23T05:45:13.258283+00:00"
-  },
-  "https://www.threads.com/t/DgCuHpAAfyS": {
-    "title": "@feelfree_ai: Expo 팀이 단 36줄의 코드로 모바일 실시간 음성 AI 에이전트를 구현하...",
-    "sent_at": "2026-11-23T05:45:12.775663+00:00"
-  },
-  "https://www.threads.com/t/DgD-8REAVMw": {
-    "title": "@feelfree_ai: 100개 이상의 데이터셋으로 오픈소스와 API 모델을 한 번에 평가할 수 ᄋ...",
-    "sent_at": "2026-11-23T05:45:12.297044+00:00"
-  },
-  "https://toss.tech/article/multi-task-learning-in-finance": {
-    "title": "목적마다, 상품마다 늘던 모델을 하나로: 금융 도메인에 멀티태스크 학습 적용하기",
-    "sent_at": "2026-11-23T05:44:59.837933+00:00"
-  },
-  "https://openai.com/index/perplexity-and-intelligence": {
-    "title": "Perplexity and Intelligence",
-    "sent_at": "2026-11-23T05:44:52.914170+00:00"
-  },
-  "https://techcrunch.com/?p=3191157": {
-    "title": "Why data centers are at the center of the Big Tech backlash",
-    "sent_at": "2026-11-23T05:44:46.759268+00:00"
-  },
-  "https://techcrunch.com/?p=3050440": {
-    "title": "The best apps to make new friends right now",
-    "sent_at": "2026-11-23T05:44:46.268324+00:00"
-  },
-  "https://techcrunch.com/?p=3191164": {
-    "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-    "sent_at": "2026-11-23T05:44:45.814931+00:00"
   }
 }
