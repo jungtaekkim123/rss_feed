@@ -1,4 +1,40 @@
 {
+  "https://www.threads.com/t/DhVdOJpEu-w": {
+    "title": "@feelfree_ai: 3초 음성만으로 목소리를 복제해 기기에서 바로 실행하는 Neuphonic의 온디바이스 TTS 'NeuTTS'가 Open TTS 리더보드 9개 언어 통합 1위(복제 오...",
+    "sent_at": "2026-12-25T04:39:04.704158+00:00"
+  },
+  "https://www.threads.com/t/DhWMIM7n63T": {
+    "title": "@feelfree_ai: 마인크래프트 게임에서 빈 인벤토리와 처음 보는 시드에서 게임 명령 없이 시작한 'The Harness'가 46분 02초 만에 사망 없이 엔더 드래곤을 격파...",
+    "sent_at": "2026-12-25T04:39:04.276120+00:00"
+  },
+  "https://www.threads.com/t/DhWicjdGeM9": {
+    "title": "@feelfree_ai: Codex 에이전트 200개가 73시간 동안 학습 없이 가중치를 직접 작성해 약 1억 개 파라미터 규모의 언어모델을 만들었습니다. 경사하강법과 데이터...",
+    "sent_at": "2026-12-25T04:39:03.853125+00:00"
+  },
+  "https://www.threads.com/t/DhW5X_sAes_": {
+    "title": "@feelfree_ai: MongoDB가 결제·거래·대출처럼 실수 비용이 큰 업무에서 AI 에이전트를 실행 전에 통제하는 'Agent Control Center' v1.0을 다룬 백서를 내놨습...",
+    "sent_at": "2026-12-25T04:39:03.435180+00:00"
+  },
+  "https://techcrunch.com/?p=3203144": {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "sent_at": "2026-12-25T04:38:35.835588+00:00"
+  },
+  "https://techcrunch.com/?p=3203531": {
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "sent_at": "2026-12-25T04:38:35.387314+00:00"
+  },
+  "https://techcrunch.com/?p=3203041": {
+    "title": "Why tech made us feel insane this year",
+    "sent_at": "2026-12-25T04:38:34.974765+00:00"
+  },
+  "https://techcrunch.com/?p=3201828": {
+    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "sent_at": "2026-12-25T04:38:34.547984+00:00"
+  },
+  "https://techcrunch.com/?p=3203542": {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "sent_at": "2026-12-25T04:38:34.116537+00:00"
+  },
   "https://www.threads.com/t/DhR7Fa-kqSP": {
     "title": "@feelfree_ai: 『핸즈온 LLM』 공동 저자인 딥마인드의 Maarten Grootendorst가 30개 이상의 도해로 정리한 'Looped Transformers 비주얼 가이드'를 공개했습니...",
     "sent_at": "2026-12-24T04:52:58.898148+00:00"
@@ -1962,41 +1998,5 @@
   "https://d2.naver.com/helloworld/1126768": {
     "title": "새벽 3시 54분, Agent가 먼저 분석하고 처리했습니다",
     "sent_at": "2026-11-24T08:22:42.977386+00:00"
-  },
-  "https://d2.naver.com/helloworld/3284900": {
-    "title": "AI 신입사원을 뉴스 데이터 시니어로 키우는 레포, news-data",
-    "sent_at": "2026-11-24T08:22:42.628034+00:00"
-  },
-  "01M7XNSFEMYQNMHGRYWVF2TQ82": {
-    "title": "Probing DNS at Cloudflare",
-    "sent_at": "2026-11-24T08:22:34.657390+00:00"
-  },
-  "https://huggingface.co/blog/agentic-evals": {
-    "title": "How to build and maintain an agentic evaluation",
-    "sent_at": "2026-11-24T08:22:32.993992+00:00"
-  },
-  "https://huggingface.co/blog/allenai/robotrack": {
-    "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-    "sent_at": "2026-11-24T08:22:32.642377+00:00"
-  },
-  "https://blogs.nvidia.com/?p=100141": {
-    "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-    "sent_at": "2026-11-24T08:22:30.811761+00:00"
-  },
-  "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/": {
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "sent_at": "2026-11-24T08:22:29.905565+00:00"
-  },
-  "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "sent_at": "2026-11-24T08:22:29.299203+00:00"
-  },
-  "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": {
-    "title": "Connected intelligence for in-house legal",
-    "sent_at": "2026-11-24T08:22:28.944388+00:00"
-  },
-  "https://openai.com/index/introducing-shirudo": {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "sent_at": "2026-11-24T08:22:28.526449+00:00"
   }
 }
