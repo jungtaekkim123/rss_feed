@@ -1,4 +1,20 @@
 {
+  "https://www.threads.com/t/DhYMy5soFld": {
+    "title": "@feelfree_ai: CUDA 학습부터 프로파일링·최적화까지 필요한 자료를 한곳에서 찾을 수 있는 'GPU Starter Resources'가 GitHub에 올라왔습니다. GPU 기초 슬라...",
+    "sent_at": "2026-12-26T04:35:50.641797+00:00"
+  },
+  "https://www.threads.com/t/DhZMfFPGewA": {
+    "title": "@feelfree_ai: 2027년 개인 에이전트 경쟁은 가장 좋은 모델이 아니라 사용자를 가장 잘 아는 맥락과 메모리에서 갈릴 거라고 MongoDB가 전망했습니다. 방대한 ...",
+    "sent_at": "2026-12-26T04:35:50.239833+00:00"
+  },
+  "https://techcrunch.com/?p=3203654": {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "sent_at": "2026-12-26T04:35:26.600496+00:00"
+  },
+  "https://techcrunch.com/?p=3088496": {
+    "title": "A look back at the European unicorns of 2026",
+    "sent_at": "2026-12-26T04:35:26.194143+00:00"
+  },
   "https://www.threads.com/t/DhVdOJpEu-w": {
     "title": "@feelfree_ai: 3초 음성만으로 목소리를 복제해 기기에서 바로 실행하는 Neuphonic의 온디바이스 TTS 'NeuTTS'가 Open TTS 리더보드 9개 언어 통합 1위(복제 오...",
     "sent_at": "2026-12-25T04:39:04.704158+00:00"
@@ -1982,21 +1998,5 @@
   "https://www.threads.com/t/DgHJgbPgVlu": {
     "title": "@feelfree_ai: 상하이테크와 바이트댄스 연구팀이 1,000만 회 이상의 LLM 호출을 검증...",
     "sent_at": "2026-11-24T08:22:58.366596+00:00"
-  },
-  "https://d2.naver.com/helloworld/2526679": {
-    "title": "Spark 배치 파이프라인 Distributed Tracing 도입",
-    "sent_at": "2026-11-24T08:22:44.044827+00:00"
-  },
-  "https://d2.naver.com/helloworld/7131556": {
-    "title": "GPU 노드 검증 자동화: 상시 점검부터 부하 검증까지",
-    "sent_at": "2026-11-24T08:22:43.692871+00:00"
-  },
-  "https://d2.naver.com/helloworld/5087915": {
-    "title": "뇌를 닮은 세컨드 브레인: 토큰 낭비 없는 RAG",
-    "sent_at": "2026-11-24T08:22:43.335204+00:00"
-  },
-  "https://d2.naver.com/helloworld/1126768": {
-    "title": "새벽 3시 54분, Agent가 먼저 분석하고 처리했습니다",
-    "sent_at": "2026-11-24T08:22:42.977386+00:00"
   }
 }
