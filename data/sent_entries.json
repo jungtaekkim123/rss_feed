@@ -1,4 +1,40 @@
 {
+  "https://www.threads.com/t/DhZpKzHHyq7": {
+    "title": "@feelfree_ai: LLM이 트랜스포머 가중치를 직접 작성해 경사하강법으로 0%에 그친 Maze-Hard 벤치마크를 100% 해결한 Looped Weight-Space Programming 논문이 ...",
+    "sent_at": "2026-12-27T04:18:51.712378+00:00"
+  },
+  "https://www.threads.com/t/DhaANVMmeEc": {
+    "title": "@feelfree_ai: 아이디어는 떠오르는데 실제 수요가 있는 문제인지부터 막막할 때, 스타트업·앱 아이디어 발굴 도구 103개를 한곳에서 검색할 수 있는 'Idea Fin...",
+    "sent_at": "2026-12-27T04:18:51.255635+00:00"
+  },
+  "https://www.threads.com/t/Dhb52pSERtR": {
+    "title": "@feelfree_ai: 긴 오디오에서는 답을 만드는 모델뿐 아니라 채점하는 심사 모델도 실제 소리보다 언어모델 사전지식에 기댈 수 있다는 지적이 나왔습니다. 베이...",
+    "sent_at": "2026-12-27T04:18:50.813083+00:00"
+  },
+  "https://www.threads.com/t/Dhb6jXtnw_X": {
+    "title": "@feelfree_ai: ARTEX, Cairn, PentAGI, HexStrike 같은 에이전트형 공격 프레임워크에 맞서는 오픈소스 방어 프로젝트 Stop Artex Against가 공개됐습니다. AI ...",
+    "sent_at": "2026-12-27T04:18:50.353288+00:00"
+  },
+  "https://techcrunch.com/?p=3202349": {
+    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "sent_at": "2026-12-27T04:18:24.679521+00:00"
+  },
+  "https://techcrunch.com/?p=3202409": {
+    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "sent_at": "2026-12-27T04:18:24.239492+00:00"
+  },
+  "https://techcrunch.com/?p=3203703": {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "sent_at": "2026-12-27T04:18:23.789737+00:00"
+  },
+  "https://techcrunch.com/?p=3203705": {
+    "title": "It’s a tough time for influencers",
+    "sent_at": "2026-12-27T04:18:23.337073+00:00"
+  },
+  "https://techcrunch.com/?p=3203707": {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "sent_at": "2026-12-27T04:18:22.891230+00:00"
+  },
   "https://www.threads.com/t/DhYMy5soFld": {
     "title": "@feelfree_ai: CUDA 학습부터 프로파일링·최적화까지 필요한 자료를 한곳에서 찾을 수 있는 'GPU Starter Resources'가 GitHub에 올라왔습니다. GPU 기초 슬라...",
     "sent_at": "2026-12-26T04:35:50.641797+00:00"
@@ -1962,41 +1998,5 @@
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "sent_at": "2026-11-25T06:58:44.221909+00:00"
-  },
-  "https://github.blog/?p=100438": {
-    "title": "These are the gifts developers will actually want",
-    "sent_at": "2026-11-25T06:58:33.210991+00:00"
-  },
-  "https://techcrunch.com/?p=3192038": {
-    "title": "Even the best AI agents struggle with everyday life",
-    "sent_at": "2026-11-25T06:58:32.668519+00:00"
-  },
-  "https://techcrunch.com/?p=3192009": {
-    "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-    "sent_at": "2026-11-25T06:58:32.297886+00:00"
-  },
-  "https://techcrunch.com/?p=3192058": {
-    "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "sent_at": "2026-11-25T06:58:31.935910+00:00"
-  },
-  "https://techcrunch.com/?p=3192124": {
-    "title": "Trump reportedly says pardoning Jensen Huang is ‘an option’",
-    "sent_at": "2026-11-25T06:58:31.549149+00:00"
-  },
-  "https://techcrunch.com/?p=3191990": {
-    "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-    "sent_at": "2026-11-25T06:58:31.163318+00:00"
-  },
-  "https://www.threads.com/t/DgEvBYVga2B": {
-    "title": "@feelfree_ai: LLM이 짧은 파이썬 코드로 깔끔한 아키텍처 다이어그램을 즉시 그려...",
-    "sent_at": "2026-11-24T08:22:59.089565+00:00"
-  },
-  "https://www.threads.com/t/DgGa0EqAZxk": {
-    "title": "@feelfree_ai: OpenAI가 Cisco와 함께 서비스 중단 없이 AI 에이전트가 시스템을 방어하는...",
-    "sent_at": "2026-11-24T08:22:58.730798+00:00"
-  },
-  "https://www.threads.com/t/DgHJgbPgVlu": {
-    "title": "@feelfree_ai: 상하이테크와 바이트댄스 연구팀이 1,000만 회 이상의 LLM 호출을 검증...",
-    "sent_at": "2026-11-24T08:22:58.366596+00:00"
   }
 }
