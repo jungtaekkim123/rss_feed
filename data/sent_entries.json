@@ -1,4 +1,40 @@
 {
+  "https://www.threads.com/t/DhdLG-7j6j5": {
+    "title": "@feelfree_ai: 허깅페이스가 Claude Code와 Codex 등을 오갈 때 문맥을 그대로 이어주는 AI 코딩 에이전트용 영구 메모리 도구 'Funes'를 공개했습니다. 과거 세...",
+    "sent_at": "2026-12-28T04:46:59.200031+00:00"
+  },
+  "https://www.threads.com/t/DheNiOoj-10": {
+    "title": "@feelfree_ai: NVIDIA·CMU·MIT 연구진이 코딩 에이전트로 GPU 커널을 최적화해 'Muse Spark Open Kernel Challenge' 서빙 트랙에서 SGLang 대비 처리량을 4.42...",
+    "sent_at": "2026-12-28T04:46:58.763429+00:00"
+  },
+  "https://www.threads.com/t/DhekjG0j6FY": {
+    "title": "@feelfree_ai: kalyan-ks가 텍스트 속 개인정보(PII)를 찾아내는 모델 5종과 데이터셋 1종을 묶은 'Robust PII Guard' 컬렉션을 Hugging Face에 공개했습니다. ...",
+    "sent_at": "2026-12-28T04:46:58.302474+00:00"
+  },
+  "https://goddaehee.tistory.com/684": {
+    "title": "보리스 체르니의 초보자도 따라 하는 claude code 사용법 12가지(클로드 코드 만든 사람은 이제 터미널을 거의 안 연다)",
+    "sent_at": "2026-12-28T04:46:38.312151+00:00"
+  },
+  "https://techcrunch.com/?p=3203722": {
+    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+    "sent_at": "2026-12-28T04:46:32.175575+00:00"
+  },
+  "https://techcrunch.com/?p=3203724": {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "sent_at": "2026-12-28T04:46:31.724826+00:00"
+  },
+  "https://techcrunch.com/?p=3203727": {
+    "title": "Elizabeth Holmes has a new legal team",
+    "sent_at": "2026-12-28T04:46:31.274856+00:00"
+  },
+  "https://techcrunch.com/?p=3102406": {
+    "title": "Tired of doomscrolling? Try these apps instead",
+    "sent_at": "2026-12-28T04:46:30.839349+00:00"
+  },
+  "https://techcrunch.com/?p=3203733": {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "sent_at": "2026-12-28T04:46:30.417608+00:00"
+  },
   "https://www.threads.com/t/DhZpKzHHyq7": {
     "title": "@feelfree_ai: LLM이 트랜스포머 가중치를 직접 작성해 경사하강법으로 0%에 그친 Maze-Hard 벤치마크를 100% 해결한 Looped Weight-Space Programming 논문이 ...",
     "sent_at": "2026-12-27T04:18:51.712378+00:00"
@@ -1962,41 +1998,5 @@
   "c2ba2dc45c5f6d0f3d50ffb444e6dae226deff4f": {
     "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
     "sent_at": "2026-11-25T06:58:50.839114+00:00"
-  },
-  "https://medium.com/p/2e6b42810f49": {
-    "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
-    "sent_at": "2026-11-25T06:58:49.597297+00:00"
-  },
-  "https://medium.com/p/6b0811a1c015": {
-    "title": "Making Failure Diagnosis Reliable with Pensive AI",
-    "sent_at": "2026-11-25T06:58:49.232721+00:00"
-  },
-  "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance": {
-    "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-    "sent_at": "2026-11-25T06:58:47.478979+00:00"
-  },
-  "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/": {
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "sent_at": "2026-11-25T06:58:46.371427+00:00"
-  },
-  "https://openai.com/business/customer-stories/clay-plugins-openai": {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "sent_at": "2026-11-25T06:58:45.706387+00:00"
-  },
-  "https://openai.com/business/customer-stories/ifood": {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "sent_at": "2026-11-25T06:58:45.318364+00:00"
-  },
-  "https://openai.com/business/customer-stories/intentful-dots": {
-    "title": "How Intentful uses dots to make more time for growth",
-    "sent_at": "2026-11-25T06:58:44.954561+00:00"
-  },
-  "https://openai.com/index/searching-for-distant-planets-with-astra": {
-    "title": "Searching for distant planets with Astra",
-    "sent_at": "2026-11-25T06:58:44.584983+00:00"
-  },
-  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "sent_at": "2026-11-25T06:58:44.221909+00:00"
   }
 }
