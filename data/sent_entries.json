@@ -1,4 +1,56 @@
 {
+  "https://www.threads.com/t/DhfjY2Nj5Xi": {
+    "title": "@feelfree_ai: NIST NCCoE가 AI 에이전트에도 신원 확인과 접근 권한 통제가 필요하다는 콘셉트 페이퍼를 내놓고 의견 수렴까지 마쳤습니다. 에이전트가 다양한 ...",
+    "sent_at": "2026-12-29T05:55:35.109823+00:00"
+  },
+  "https://www.threads.com/t/DhhCKTvHxZM": {
+    "title": "@feelfree_ai: KlingAI 리서치가 AI 에이전트의 하네스를 스스로 진화시켜 작업 해결률을 52.4%에서 79.5%까지 끌어올린 'RSI-Galaxy' 논문을 공개했습니다. 프...",
+    "sent_at": "2026-12-29T05:55:34.662164+00:00"
+  },
+  "https://toss.tech/article/paper-zero-6": {
+    "title": "페이퍼 제로 #6: 서류를 읽고 옮겨 적는 OCR",
+    "sent_at": "2026-12-29T05:55:24.479853+00:00"
+  },
+  "https://medium.com/p/3c697eeed4e4": {
+    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "sent_at": "2026-12-29T05:55:16.642494+00:00"
+  },
+  "https://engineering.fb.com/?p=25429": {
+    "title": "Astryx: Building a Design System With the Community",
+    "sent_at": "2026-12-29T05:55:08.708571+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "sent_at": "2026-12-29T05:55:07.930963+00:00"
+  },
+  "https://goddaehee.tistory.com/685": {
+    "title": "피클 말고 어떤 AI 비서가 있을까? 부이&middot;키링&middot;모모&middot;인스팅트 비교",
+    "sent_at": "2026-12-29T05:55:05.896680+00:00"
+  },
+  "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": {
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "sent_at": "2026-12-29T05:54:59.729538+00:00"
+  },
+  "https://techcrunch.com/?p=3202913": {
+    "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+    "sent_at": "2026-12-29T05:54:58.736521+00:00"
+  },
+  "https://techcrunch.com/?p=3202321": {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "sent_at": "2026-12-29T05:54:58.281050+00:00"
+  },
+  "https://techcrunch.com/?p=3203806": {
+    "title": "Megaspeed now faces criminal charges in Singapore",
+    "sent_at": "2026-12-29T05:54:57.748686+00:00"
+  },
+  "https://techcrunch.com/?p=3201834": {
+    "title": "Can a word-guessing game keep AI under control?",
+    "sent_at": "2026-12-29T05:54:57.295090+00:00"
+  },
+  "https://techcrunch.com/?p=3203814": {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "sent_at": "2026-12-29T05:54:56.839085+00:00"
+  },
   "https://www.threads.com/t/DhdLG-7j6j5": {
     "title": "@feelfree_ai: 허깅페이스가 Claude Code와 Codex 등을 오갈 때 문맥을 그대로 이어주는 AI 코딩 에이전트용 영구 메모리 도구 'Funes'를 공개했습니다. 과거 세...",
     "sent_at": "2026-12-28T04:46:59.200031+00:00"
@@ -1946,57 +1998,5 @@
   "https://github.blog/?p=99982": {
     "title": "How to choose the next safe step in application modernization",
     "sent_at": "2026-11-26T06:50:05.541506+00:00"
-  },
-  "https://github.blog/?p=100468": {
-    "title": "Art of play in the age of AI",
-    "sent_at": "2026-11-26T06:50:05.167397+00:00"
-  },
-  "https://techcrunch.com/?p=3192474": {
-    "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-    "sent_at": "2026-11-26T06:50:03.576695+00:00"
-  },
-  "https://techcrunch.com/?p=3192475": {
-    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-    "sent_at": "2026-11-26T06:50:03.201759+00:00"
-  },
-  "https://techcrunch.com/?p=3192524": {
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "sent_at": "2026-11-26T06:50:02.837852+00:00"
-  },
-  "https://techcrunch.com/?p=3192570": {
-    "title": "FCC approves SpaceX plan to put AI data centers in space",
-    "sent_at": "2026-11-26T06:50:02.471034+00:00"
-  },
-  "https://techcrunch.com/?p=3192614": {
-    "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-    "sent_at": "2026-11-26T06:50:02.101849+00:00"
-  },
-  "https://www.threads.com/t/DgH5_pfkjdV": {
-    "title": "@feelfree_ai: LLM 호출 전 개인정보를 자동 마스킹하는 newmean-pii가 LangChain 공식 문서ᄋ...",
-    "sent_at": "2026-11-25T06:59:10.847451+00:00"
-  },
-  "https://www.threads.com/t/DgIG8uRASZT": {
-    "title": "@feelfree_ai: LiteLLM이 에이전트의 모델과 하네스 조합을 통과율과 비용으로 비교해 ᄌ...",
-    "sent_at": "2026-11-25T06:59:10.473102+00:00"
-  },
-  "https://www.threads.com/t/DgJdjhegWSq": {
-    "title": "@feelfree_ai: MIT CSAIL이 하네스 기반 합성 데이터 학습으로 Qwen3.8-27B 대비 긴 컨텍스트 ᄉ...",
-    "sent_at": "2026-11-25T06:59:10.101443+00:00"
-  },
-  "https://d2.naver.com/helloworld/4331341": {
-    "title": "OmniEvaluator: AI 모델과 에이전트를 위한 통합 평가 프레임워크",
-    "sent_at": "2026-11-25T06:58:56.963138+00:00"
-  },
-  "https://d2.naver.com/helloworld/5512498": {
-    "title": "AI가 만든 결과를 그대로 믿고 계신가요?",
-    "sent_at": "2026-11-25T06:58:56.586873+00:00"
-  },
-  "https://d2.naver.com/helloworld/6934862": {
-    "title": "운영자의 시간을 아끼는 AI 에이전트 1부 - RCA·Q&A 운영 지식그래프",
-    "sent_at": "2026-11-25T06:58:56.221615+00:00"
-  },
-  "c2ba2dc45c5f6d0f3d50ffb444e6dae226deff4f": {
-    "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
-    "sent_at": "2026-11-25T06:58:50.839114+00:00"
   }
 }
