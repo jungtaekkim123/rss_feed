@@ -1,4 +1,52 @@
 {
+  "https://www.threads.com/t/Dhh79ETm-WO": {
+    "title": "@feelfree_ai: 엔비디아 NVlabs가 복수 실행과 수동 편집을 포함해 에이전트 세션 515개와 토큰 62억 8,100만 개를 들인 40초 영화 'Rally in the Rain'의 Nano ...",
+    "sent_at": "2026-12-30T04:58:04.287755+00:00"
+  },
+  "https://www.threads.com/t/DhjCa0kGIwl": {
+    "title": "@feelfree_ai: 스탠퍼드 연구진이 에이전트 과제의 75.1%를 노트북에서 끝내면서 과제당 비용을 0.078달러까지 낮췄습니다. 로컬 모델이 모든 과제를 먼저 시도...",
+    "sent_at": "2026-12-30T04:58:03.815674+00:00"
+  },
+  "https://www.threads.com/t/DhjYzezDzlX": {
+    "title": "@feelfree_ai: 배출량 보고서 12개에서 틀린 숫자를 지목하고 수정 조언까지 줬는데도 글쓰기 에이전트가 고친 수치 오류는 35개 중 단 0개에 그쳤습니다. 반면 ...",
+    "sent_at": "2026-12-30T04:58:03.354885+00:00"
+  },
+  "https://www.threads.com/t/DhjvY_1paFe": {
+    "title": "@feelfree_ai: Sebastian Raschka가 12월 25일 공개된 Ling 3.3 Flash까지 담아 총 152개 모델의 아키텍처 도식과 팩트시트를 12월 26일 업데이트했습니다. 2억 ...",
+    "sent_at": "2026-12-30T04:58:02.887117+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": {
+    "title": "The latest AI news we announced in December 2026",
+    "sent_at": "2026-12-30T04:57:44.333508+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": {
+    "title": "60 of our biggest announcements in 2026",
+    "sent_at": "2026-12-30T04:57:43.876866+00:00"
+  },
+  "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": {
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "sent_at": "2026-12-30T04:55:27.871958+00:00"
+  },
+  "https://techcrunch.com/?p=3202263": {
+    "title": "Why nuclear startups are supersizing their small modular reactors",
+    "sent_at": "2026-12-30T04:55:26.933295+00:00"
+  },
+  "https://techcrunch.com/?p=3203855": {
+    "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+    "sent_at": "2026-12-30T04:55:26.464205+00:00"
+  },
+  "https://techcrunch.com/?p=3202350": {
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "sent_at": "2026-12-30T04:55:26.020899+00:00"
+  },
+  "https://techcrunch.com/?p=3203609": {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "sent_at": "2026-12-30T04:55:25.568202+00:00"
+  },
+  "https://techcrunch.com/?p=3203884": {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "sent_at": "2026-12-30T04:55:25.108030+00:00"
+  },
   "https://www.threads.com/t/DhfjY2Nj5Xi": {
     "title": "@feelfree_ai: NIST NCCoE가 AI 에이전트에도 신원 확인과 접근 권한 통제가 필요하다는 콘셉트 페이퍼를 내놓고 의견 수렴까지 마쳤습니다. 에이전트가 다양한 ...",
     "sent_at": "2026-12-29T05:55:35.109823+00:00"
@@ -1950,53 +1998,5 @@
   "https://techcrunch.com/?p=3192803": {
     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
     "sent_at": "2026-11-27T06:42:18.087809+00:00"
-  },
-  "https://www.threads.com/t/DgKMRXkgX2V": {
-    "title": "@feelfree_ai: HKUST와 엔비디아가 공개한 자율 연구 에이전트 하네스 MLEvolver가 MLE-Bench Lite ᄆ...",
-    "sent_at": "2026-11-26T06:50:38.974743+00:00"
-  },
-  "https://www.threads.com/t/DgK-bk6kuAE": {
-    "title": "@feelfree_ai: Linkup이 BEIR-15에서 57.2 nDCG@10을 기록하며 동급 late-interaction 모델과 맞먹는 150M ᄒ...",
-    "sent_at": "2026-11-26T06:50:38.566609+00:00"
-  },
-  "https://www.threads.com/t/DgLwKtygdaC": {
-    "title": "@feelfree_ai: 텐센트 위챗 팀이 4B 크기로 알리바바의 30B 모델을 17개 오디오-비디오 베...",
-    "sent_at": "2026-11-26T06:50:38.176713+00:00"
-  },
-  "https://toss.tech/article/loan_review": {
-    "title": "디자인 시스템이 있는데도 화면은 왜 제각각일까?",
-    "sent_at": "2026-11-26T06:50:27.499089+00:00"
-  },
-  "https://d2.naver.com/helloworld/5073599": {
-    "title": "운영자의 시간을 아끼는 AI 에이전트 2부 - MCP 부터 Agent 설계까지",
-    "sent_at": "2026-11-26T06:50:23.881053+00:00"
-  },
-  "https://d2.naver.com/helloworld/7426315": {
-    "title": "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
-    "sent_at": "2026-11-26T06:50:23.489859+00:00"
-  },
-  "01M87EHEACB4SNPV680X1CZPQ1": {
-    "title": "Introducing Search for Agents",
-    "sent_at": "2026-11-26T06:50:18.824551+00:00"
-  },
-  "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "sent_at": "2026-11-26T06:50:17.229030+00:00"
-  },
-  "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": {
-    "title": "An Indic Voice Agent with CUGA",
-    "sent_at": "2026-11-26T06:50:16.858876+00:00"
-  },
-  "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
-    "title": "Where scientists draw the line on AI agents",
-    "sent_at": "2026-11-26T06:50:16.491196+00:00"
-  },
-  "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "sent_at": "2026-11-26T06:50:16.082714+00:00"
-  },
-  "https://github.blog/?p=99982": {
-    "title": "How to choose the next safe step in application modernization",
-    "sent_at": "2026-11-26T06:50:05.541506+00:00"
   }
 }
