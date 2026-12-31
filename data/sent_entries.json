@@ -1,4 +1,40 @@
 {
+  "https://www.threads.com/t/Dhkg4jGD-1d": {
+    "title": "@feelfree_ai: 음성 AI 에이전트로 5분 통화하면 기본 구성에서 약 21.6센트, 1,000분 운영하면 약 $43.19가 드는 것으로 계산됐습니다. ShipVoice의 LiveKit 가...",
+    "sent_at": "2026-12-31T04:59:25.857755+00:00"
+  },
+  "https://www.threads.com/t/DhmLSz3mIih": {
+    "title": "@feelfree_ai: 재학습 없이 NVIDIA Dory1.0-4B 디코딩을 4-loop보다 2.1~2.3배 빠르게 만드는 'FastLoop'가 GitHub에 올라왔습니다. 메모리는 1-loop에 가깝게 ...",
+    "sent_at": "2026-12-31T04:59:25.406180+00:00"
+  },
+  "https://goddaehee.tistory.com/686": {
+    "title": "네이버 버드 후기, 어떤 일들이 가능하고 불가능할까?(feat 피클&middot;뮤즈&middot;닷츠&middot;듀엣 비교)",
+    "sent_at": "2026-12-31T04:59:06.690155+00:00"
+  },
+  "https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": {
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "sent_at": "2026-12-31T04:59:01.591644+00:00"
+  },
+  "https://techcrunch.com/?p=3134048": {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "sent_at": "2026-12-31T04:59:00.877248+00:00"
+  },
+  "https://techcrunch.com/?p=3202141": {
+    "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+    "sent_at": "2026-12-31T04:59:00.454397+00:00"
+  },
+  "https://techcrunch.com/?p=3199250": {
+    "title": "Geothermal promises to start reshaping the grid in 2027",
+    "sent_at": "2026-12-31T04:58:59.995822+00:00"
+  },
+  "https://techcrunch.com/?p=3203315": {
+    "title": "The worst hacks, breaches, and cyberattacks of 2026",
+    "sent_at": "2026-12-31T04:58:59.554479+00:00"
+  },
+  "https://techcrunch.com/?p=3203922": {
+    "title": "Is Kalshi stacked against the little guy?",
+    "sent_at": "2026-12-31T04:58:59.126142+00:00"
+  },
   "https://www.threads.com/t/Dhh79ETm-WO": {
     "title": "@feelfree_ai: 엔비디아 NVlabs가 복수 실행과 수동 편집을 포함해 에이전트 세션 515개와 토큰 62억 8,100만 개를 들인 40초 영화 'Rally in the Rain'의 Nano ...",
     "sent_at": "2026-12-30T04:58:04.287755+00:00"
@@ -1962,41 +1998,5 @@
   "https://www.threads.com/t/DgOWIUnAdVv": {
     "title": "@feelfree_ai: NVIDIA가 에이전트 모델 스스로 컨텍스트를 관리하게 해 GPT 6.1의 정확도ᄅ...",
     "sent_at": "2026-11-27T06:42:47.641724+00:00"
-  },
-  "https://www.threads.com/t/DgO5hC-gVlC": {
-    "title": "@feelfree_ai: 구글 딥마인드가 AI 에이전트로 로봇 제어 코드를 짜고 3~5초 만에 물리 ...",
-    "sent_at": "2026-11-27T06:42:47.184149+00:00"
-  },
-  "https://huggingface.co/blog/training-swarms": {
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "sent_at": "2026-11-27T06:42:28.826852+00:00"
-  },
-  "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "sent_at": "2026-11-27T06:42:28.367302+00:00"
-  },
-  "https://blogs.nvidia.com/?p=100151": {
-    "title": "Come for the Games, Stay for the Community With GeForce NOW",
-    "sent_at": "2026-11-27T06:42:26.538558+00:00"
-  },
-  "https://techcrunch.com/?p=3190829": {
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "sent_at": "2026-11-27T06:42:19.866976+00:00"
-  },
-  "https://techcrunch.com/?p=3192519": {
-    "title": "A month with the iPhone Duo has changed how I use my phone",
-    "sent_at": "2026-11-27T06:42:19.411189+00:00"
-  },
-  "https://techcrunch.com/?p=3192791": {
-    "title": "X finally gets parental controls after 20 years",
-    "sent_at": "2026-11-27T06:42:18.968944+00:00"
-  },
-  "https://techcrunch.com/?p=3192015": {
-    "title": "Is Alice Huang a spy or not?",
-    "sent_at": "2026-11-27T06:42:18.518747+00:00"
-  },
-  "https://techcrunch.com/?p=3192803": {
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "sent_at": "2026-11-27T06:42:18.087809+00:00"
   }
 }
