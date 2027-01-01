@@ -1,4 +1,44 @@
 {
+  "https://www.threads.com/t/DhmnR1tFXtT": {
+    "title": "@feelfree_ai: 단 39KB짜리 모델 'Tablextract'가 실제 PDF 표 195개를 페이지당 중앙값 0.04초로 처리하며 Claude Haiku 5.5보다 높은 정확도를 기록했습니다. ...",
+    "sent_at": "2027-01-01T05:21:48.695243+00:00"
+  },
+  "https://www.threads.com/t/Dhm0KFOHw6m": {
+    "title": "@feelfree_ai: OpenSearch가 GPU 없이 일반 CPU만으로 쿼리를 28.5ms에 처리하면서도 MTEB 다국어 검색 NDCG@10 0.636을 기록한 새 희소 검색 모델(asym-multili...",
+    "sent_at": "2027-01-01T05:21:48.331236+00:00"
+  },
+  "https://www.threads.com/t/DhndsawkaAW": {
+    "title": "@feelfree_ai: LLM 추론을 더 빠르고 저렴하게 만드는 실무 지식을 한곳에서 찾아볼 수 있는 'LLM Inference Handbook'이 나왔습니다. 핵심 개념과 성능 지표부...",
+    "sent_at": "2027-01-01T05:21:47.934517+00:00"
+  },
+  "https://www.threads.com/t/Dhoxr77pas2": {
+    "title": "@feelfree_ai: BPE부터 speculative decoding까지 모델이 실제로 쓰는 순서대로, LLM을 떠받치는 수학 공식 73개를 20개 섹션으로 정리한 무료 가이드가 등장했...",
+    "sent_at": "2027-01-01T05:21:47.562572+00:00"
+  },
+  "https://huggingface.co/blog/agentic-resource-discovery": {
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "sent_at": "2027-01-01T05:21:28.176366+00:00"
+  },
+  "https://techcrunch.com/?p=3202088": {
+    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+    "sent_at": "2027-01-01T05:21:20.085740+00:00"
+  },
+  "https://techcrunch.com/?p=3203967": {
+    "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+    "sent_at": "2027-01-01T05:21:19.705034+00:00"
+  },
+  "https://techcrunch.com/?p=3162590": {
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "sent_at": "2027-01-01T05:21:19.351134+00:00"
+  },
+  "https://techcrunch.com/?p=3203975": {
+    "title": "AI is coming up with math that even experts find strange",
+    "sent_at": "2027-01-01T05:21:18.995863+00:00"
+  },
+  "https://techcrunch.com/?p=3203987": {
+    "title": "The government squeezes in one more startup stake before 2027",
+    "sent_at": "2027-01-01T05:21:18.642725+00:00"
+  },
   "https://www.threads.com/t/Dhkg4jGD-1d": {
     "title": "@feelfree_ai: 음성 AI 에이전트로 5분 통화하면 기본 구성에서 약 21.6센트, 1,000분 운영하면 약 $43.19가 드는 것으로 계산됐습니다. ShipVoice의 LiveKit 가...",
     "sent_at": "2026-12-31T04:59:25.857755+00:00"
@@ -1958,45 +1998,5 @@
   "https://techcrunch.com/?p=3192465": {
     "title": "This new sports app is designed specifically for women’s sports",
     "sent_at": "2026-11-29T05:36:19.381875+00:00"
-  },
-  "https://techcrunch.com/?p=3192854": {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "sent_at": "2026-11-29T05:36:18.908600+00:00"
-  },
-  "https://techcrunch.com/?p=3192857": {
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "sent_at": "2026-11-29T05:36:18.446101+00:00"
-  },
-  "https://techcrunch.com/?p=3192861": {
-    "title": "Iran reportedly used Starlink in military operations against U.S.",
-    "sent_at": "2026-11-29T05:36:17.990602+00:00"
-  },
-  "https://www.threads.com/t/DgPy_OWkpOn": {
-    "title": "@feelfree_ai: 같은 하드웨어에서 AI 에이전트를 10배 더 많이 돌릴 수 있는 오픈소ᄉ...",
-    "sent_at": "2026-11-28T06:17:16.532181+00:00"
-  },
-  "https://www.threads.com/t/DgQnOWikk0U": {
-    "title": "@feelfree_ai: 마이크로소프트 연구진이 기존 롱컨텍스트 프롬프팅 대비 답변 토...",
-    "sent_at": "2026-11-28T06:17:16.114369+00:00"
-  },
-  "https://www.threads.com/t/DgRe3o4Eb00": {
-    "title": "@feelfree_ai: 바이트댄스(ByteDance Seed)가 700M 모델 기준 OLMo3 대비 학습 토큰 효율을 1.7배 ᄂ...",
-    "sent_at": "2026-11-28T06:17:15.735048+00:00"
-  },
-  "https://engineering.atspotify.com/?p=7FtMaNu9UhMgadOZ3CY8Nr": {
-    "title": "September 29 Outage Incident Report: What we learnt",
-    "sent_at": "2026-11-28T06:16:58.081587+00:00"
-  },
-  "https://huggingface.co/blog/video-trainium3": {
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "sent_at": "2026-11-28T06:16:56.935911+00:00"
-  },
-  "https://www.threads.com/t/DgMn9FYlX89": {
-    "title": "@feelfree_ai: Cerebras와 UVA 연구진이 단일 H100 환경에서 기존 최고 성능(DFlash-2)보다 최대...",
-    "sent_at": "2026-11-27T06:42:48.161721+00:00"
-  },
-  "https://www.threads.com/t/DgOWIUnAdVv": {
-    "title": "@feelfree_ai: NVIDIA가 에이전트 모델 스스로 컨텍스트를 관리하게 해 GPT 6.1의 정확도ᄅ...",
-    "sent_at": "2026-11-27T06:42:47.641724+00:00"
   }
 }
