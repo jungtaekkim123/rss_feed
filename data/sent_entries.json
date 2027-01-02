@@ -1,4 +1,32 @@
 {
+  "https://www.threads.com/t/DhpathIn6ic": {
+    "title": "@feelfree_ai: 슈미트후버 연구실(KAUST)이 공개한 재귀적 자기개선 논문 Looped-RSI가 비슷하거나 낮은 추론 비용으로 HyperAgent 대비 최대 9.9배 높은 최고 ...",
+    "sent_at": "2027-01-02T04:53:36.053418+00:00"
+  },
+  "https://www.threads.com/t/DhqCmbZpdZN": {
+    "title": "@feelfree_ai: NVIDIA의 4B 모델 'Nemotron-Labs Dory2.0'가 루프를 1회에서 4회로 늘리자 13개 벤치마크 평균을 43.3에서 58.6까지 끌어올렸습니다. 최대 35B ...",
+    "sent_at": "2027-01-02T04:53:35.627372+00:00"
+  },
+  "https://www.threads.com/t/DhqYwfUmmld": {
+    "title": "@feelfree_ai: 장면 설명만 입력하면 4초 애니메이션용 셰이더 코드를 짜주는 'Inkling-2-Mini' 어댑터가 강화학습 뒤 작동하는 결과 비율을 54%에서 96%까지 끌...",
+    "sent_at": "2027-01-02T04:53:35.186051+00:00"
+  },
+  "https://www.threads.com/t/DhrBwWyARbS": {
+    "title": "@feelfree_ai: 알리바바 Accio-Lab이 추론 속도를 4배 이상 단축하고 분당 558회 클릭을 달성한 실시간 컴퓨터 조작 에이전트 SkyCUA를 공개했습니다. 하나의 고...",
+    "sent_at": "2027-01-02T04:53:34.749619+00:00"
+  },
+  "https://engineering.atspotify.com/?p=7FtMaNu9UhMgadOZ3CY8Nr": {
+    "title": "September 29 Outage Incident Report: What we learnt",
+    "sent_at": "2027-01-02T04:53:17.185818+00:00"
+  },
+  "https://techcrunch.com/?p=3203946": {
+    "title": "SPACs are back, and robot makers are lining up to use them",
+    "sent_at": "2027-01-02T04:51:01.063413+00:00"
+  },
+  "https://techcrunch.com/?p=3133770": {
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "sent_at": "2027-01-02T04:51:00.637289+00:00"
+  },
   "https://www.threads.com/t/DhmnR1tFXtT": {
     "title": "@feelfree_ai: 단 39KB짜리 모델 'Tablextract'가 실제 PDF 표 195개를 페이지당 중앙값 0.04초로 처리하며 Claude Haiku 5.5보다 높은 정확도를 기록했습니다. ...",
     "sent_at": "2027-01-01T05:21:48.695243+00:00"
@@ -1970,33 +1998,5 @@
   "https://www.threads.com/t/DgUwVj_gagu": {
     "title": "@feelfree_ai: 165개의 Inkling 2 Small 에이전트가 사람 손 없이 커널 코드를 최적화해 Qwen3.5-4B ...",
     "sent_at": "2026-11-30T06:08:57.724453+00:00"
-  },
-  "https://techcrunch.com/?p=3192897": {
-    "title": "Is the newsletter business slowing down?",
-    "sent_at": "2026-11-30T06:08:32.418669+00:00"
-  },
-  "https://techcrunch.com/?p=3192903": {
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "sent_at": "2026-11-30T06:08:32.049299+00:00"
-  },
-  "https://techcrunch.com/?p=3192900": {
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "sent_at": "2026-11-30T06:08:31.664288+00:00"
-  },
-  "https://techcrunch.com/?p=3192846": {
-    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-    "sent_at": "2026-11-30T06:08:31.289714+00:00"
-  },
-  "https://www.threads.com/t/DgSUtKCAd0G": {
-    "title": "@feelfree_ai: 거울 하나만 놓았는데 실제 로봇 팔의 블록 쌓기 성공률이 80%에...",
-    "sent_at": "2026-11-29T05:36:43.371118+00:00"
-  },
-  "https://techcrunch.com/?p=3192694": {
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "sent_at": "2026-11-29T05:36:19.863553+00:00"
-  },
-  "https://techcrunch.com/?p=3192465": {
-    "title": "This new sports app is designed specifically for women’s sports",
-    "sent_at": "2026-11-29T05:36:19.381875+00:00"
   }
 }
